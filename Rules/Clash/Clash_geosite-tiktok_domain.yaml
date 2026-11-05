@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-10-09 20:46:15
+# UPDATED: 2026-11-05 13:32:19
 # DOMAIN: 6
-# DOMAIN-SUFFIX: 31
-# TOTAL: 37
+# DOMAIN-SUFFIX: 34
+# TOTAL: 40
 
 payload:
   - +.bytedapm.com
@@ -25,9 +25,12 @@ payload:
   - +.tiktokglobalshopv.com
   - +.tiktokminis.us
   - +.tiktokrow-cdn.com
+  - +.tiktokshop.com
+  - +.tiktokstaticb.com
   - +.tiktokv.com
   - +.tiktokv.eu
   - +.tiktokv.us
+  - +.tiktokvapp.com
   - +.tiktokw.eu
   - +.tiktokw.us
   - +.ttcdn-us.com

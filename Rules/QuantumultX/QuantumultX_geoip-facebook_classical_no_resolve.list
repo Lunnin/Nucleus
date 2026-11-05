@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型，添加 no-resolve 参数
-# UPDATED: 2026-10-09 21:11:11
+# UPDATED: 2026-11-05 13:41:20
 # TOTAL: 0
 
 IP-CIDR,31.13.24.0/21,PROXY,no-resolve
@@ -63,8 +63,9 @@ IP-CIDR,157.240.134.0/24,PROXY,no-resolve
 IP-CIDR,157.240.136.0/23,PROXY,no-resolve
 IP-CIDR,157.240.139.0/24,PROXY,no-resolve
 IP-CIDR,157.240.140.0/24,PROXY,no-resolve
-IP-CIDR,157.240.156.0/23,PROXY,no-resolve
-IP-CIDR,157.240.158.0/24,PROXY,no-resolve
+IP-CIDR,157.240.143.0/24,PROXY,no-resolve
+IP-CIDR,157.240.144.0/24,PROXY,no-resolve
+IP-CIDR,157.240.156.0/22,PROXY,no-resolve
 IP-CIDR,157.240.169.0/24,PROXY,no-resolve
 IP-CIDR,157.240.170.0/24,PROXY,no-resolve
 IP-CIDR,157.240.175.0/24,PROXY,no-resolve
@@ -117,7 +118,9 @@ IP6-CIDR,2a03:2887:ff5f::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff60::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff62::/47,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff64::/46,PROXY,no-resolve
-IP6-CIDR,2a03:2887:ff68::/46,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff68::/47,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff6a::/48,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff6c::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff6f::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff70::/46,PROXY,no-resolve
 IP6-CIDR,2c0f:ef78:3::/48,PROXY,no-resolve
@@ -125,3 +128,4 @@ IP6-CIDR,2c0f:ef78:5::/48,PROXY,no-resolve
 IP6-CIDR,2c0f:ef78:9::/48,PROXY,no-resolve
 IP6-CIDR,2c0f:ef78:c::/47,PROXY,no-resolve
 IP6-CIDR,2c0f:ef78:10::/47,PROXY,no-resolve
+IP6-CIDR,2c0f:ef78:12::/48,PROXY,no-resolve

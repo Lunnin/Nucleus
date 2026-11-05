@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:17:26
+# UPDATED: 2026-11-05 13:44:18
 # DOMAIN: 10
-# HOST-SUFFIX: 13
-# TOTAL: 23
+# HOST-SUFFIX: 14
+# TOTAL: 24
 
 d1v5ir2lpwr8os.cloudfront.net
 d22qjgkvxw22r6.cloudfront.net
@@ -28,6 +28,7 @@ static.siege-amazon.com
 .primevideo.info
 .primevideo.org
 .primevideo.tv
+.pv-cdn.net
 .prod.service.minerva.devices.a2z.com
 .amazonprimevideo.cn
 .amazonprimevideo.com.cn

@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:11:25
+# UPDATED: 2026-11-05 13:41:31
 # HOST: 134
 # HOST-SUFFIX: 126
 # TOTAL: 260
@@ -259,12 +259,12 @@ HOST-SUFFIX,compresspdf.new,REJECT
 HOST-SUFFIX,pdf.new,REJECT
 HOST-SUFFIX,sign.new,REJECT
 HOST-SUFFIX,scene7.com,REJECT
-HOST-SUFFIX,adobestats.io,REJECT
 HOST-SUFFIX,typekit.com,REJECT
 HOST-SUFFIX,typekit.net,REJECT
 HOST-SUFFIX,mageconf.com.ua,REJECT
 HOST-SUFFIX,marketo.co.uk,REJECT
 HOST-SUFFIX,adobedc.cn,REJECT
+HOST-SUFFIX,adobestats.io,REJECT
 HOST-SUFFIX,advertising.adobe.com,REJECT
 HOST-SUFFIX,demdex.net,REJECT
 HOST-SUFFIX,tubemogul.com,REJECT

@@ -3,14 +3,14 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 RULE-SET 类型
-# UPDATED: 2026-10-09 21:16:09
+# UPDATED: 2026-11-05 13:43:11
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 38
-# TOTAL: 40
+# DOMAIN-SUFFIX: 39
+# TOTAL: 41
 
 DOMAIN,location.microsoft.com
 DOMAIN-SUFFIX,bing
-DOMAIN-SUFFIX,masalladeloslimites.com
+DOMAIN-SUFFIX,flipwithsurface.com
 DOMAIN-SUFFIX,microsoftpartnersolutions.com
 DOMAIN-SUFFIX,bing123.com
 DOMAIN-SUFFIX,bingagencyawards.com
@@ -18,20 +18,21 @@ DOMAIN-SUFFIX,bingapis.com
 DOMAIN-SUFFIX,bingapistatistics.com
 DOMAIN-SUFFIX,bingparachute.com
 DOMAIN-SUFFIX,bingsandbox.com
+DOMAIN-SUFFIX,bingstatic.com
 DOMAIN-SUFFIX,bingvisualsearch.com
 DOMAIN-SUFFIX,bingworld.com
 DOMAIN-SUFFIX,bluehatnights.com
 DOMAIN-SUFFIX,dictate.ms
-DOMAIN-SUFFIX,flipwithsurface.com
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.net
+DOMAIN-SUFFIX,masalladeloslimites.com
+DOMAIN-SUFFIX,office365love.com
 DOMAIN-SUFFIX,microsoftdiplomados.com
-DOMAIN-SUFFIX,microsoft-give.com
 DOMAIN-SUFFIX,microsoftlatamholiday.com
 DOMAIN-SUFFIX,microsoftmxfilantropia.com
-DOMAIN-SUFFIX,microsoftcloudsummit.com
+DOMAIN-SUFFIX,microsoft-give.com
 DOMAIN-SUFFIX,msunlimitedcloudsummit.com
-DOMAIN-SUFFIX,office365love.com
+DOMAIN-SUFFIX,microsoftcloudsummit.com
 DOMAIN-SUFFIX,office365tw.com
 DOMAIN-SUFFIX,renovacionoffice.com
 DOMAIN-SUFFIX,sprinklesapp.com

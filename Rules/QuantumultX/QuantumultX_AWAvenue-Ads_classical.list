@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:10:37
-# HOST: 949
+# UPDATED: 2026-11-05 13:40:54
+# HOST: 960
 # HOST-SUFFIX: 12
-# TOTAL: 961
+# TOTAL: 972
 
 HOST,1500020991.vodplayer.wxamedia.com,REJECT
 HOST,1500022744.vodplayer.wxamedia.com,REJECT
@@ -18,6 +18,8 @@ HOST,aaid.umeng.com,REJECT
 HOST,abtest-ch.snssdk.com,REJECT
 HOST,ad-api.4pyun.com,REJECT
 HOST,ad-cdn.qingting.fm,REJECT
+HOST,ad-cmp.hismarttv.com,REJECT
+HOST,ad-download.hismarttv.com,REJECT
 HOST,ad-files.4pyun.com,REJECT
 HOST,ad-scope.com,REJECT
 HOST,ad-scope.com.cn,REJECT
@@ -297,6 +299,7 @@ HOST,biz.weibo.com,REJECT
 HOST,bj-td-menta-01-callback.advlion.com,REJECT
 HOST,bj.ad.track.66mobi.com,REJECT
 HOST,books-analytics-events.apple.com,REJECT
+HOST,boost-cmp.hismarttv.com,REJECT
 HOST,bootpreload.uve.weibo.com,REJECT
 HOST,brandadsstatic.vivo.com.cn,REJECT
 HOST,browser.events.data.msn.cn,REJECT
@@ -402,6 +405,7 @@ HOST,frontend-perf-service.e.kuaishou.com,REJECT
 HOST,fxgate.baidu.com,REJECT
 HOST,g-adnet.hiaiabc.com,REJECT
 HOST,g-staic.ganjingworld.com,REJECT
+HOST,g.cn.miaozhen.com,REJECT
 HOST,g.dtv.cn.miaozhen.com,REJECT
 HOST,g.fancyapi.com,REJECT
 HOST,g2.ganjing.world,REJECT
@@ -477,6 +481,7 @@ HOST,img-c.heytapimage.com,REJECT
 HOST,img-x.jd.com,REJECT
 HOST,img.adnyg.com.w.kunlungr.com,REJECT
 HOST,img2.360buyimg.com,REJECT
+HOST,imp-cmp.hismarttv.com,REJECT
 HOST,impression-asia.chinaliftoff.io,REJECT
 HOST,impression-asia.liftoff.io,REJECT
 HOST,impression.appsflyer.com,REJECT
@@ -523,6 +528,7 @@ HOST,lives.l.aiseet.atianqi.com,REJECT
 HOST,lives.l.ott.video.qq.com,REJECT
 HOST,livewebbs2pcdn.msstatic.com,REJECT
 HOST,lm10111.jtrincc.cn,REJECT
+HOST,loading-cmp.hismarttv.com,REJECT
 HOST,log-api-mn.huxiu.com,REJECT
 HOST,log-api.huxiu.com,REJECT
 HOST,log-api.pangolin-sdk-toutiao-b.com,REJECT
@@ -612,6 +618,7 @@ HOST,ms.applvn.com,REJECT
 HOST,ms4.applovin.com,REJECT
 HOST,ms4.applvn.com,REJECT
 HOST,msdk.voiceads.cn,REJECT
+HOST,msg-cmp.hismarttv.com,REJECT
 HOST,mssdk.volces.com,REJECT
 HOST,mssdk.zijieapi.com,REJECT
 HOST,mtj.baidu.com,REJECT
@@ -661,6 +668,7 @@ HOST,p66-ad.adkwai.com,REJECT
 HOST,pagead2.googleadservices.com,REJECT
 HOST,pagead2.googlesyndication.com,REJECT
 HOST,pangolin-sdk-toutiao-b.com,REJECT
+HOST,paster-cmp.hismarttv.com,REJECT
 HOST,pay.sboot.cn,REJECT
 HOST,pcdn.xmcdn.com,REJECT
 HOST,pcdn.yximgs.com,REJECT
@@ -690,6 +698,7 @@ HOST,qmlog.baertt.com,REJECT
 HOST,qn-cdnfile1pcdn.msstatic.com,REJECT
 HOST,qqdata.ab.qq.com,REJECT
 HOST,qzs.gdtimg.com,REJECT
+HOST,recmd-cmp.hismarttv.com,REJECT
 HOST,recommend-drcn.hms.dbankcloud.cn,REJECT
 HOST,report.dxunion.cn,REJECT
 HOST,report.tencentmusic.com,REJECT
@@ -700,6 +709,7 @@ HOST,res1.hubcloud.com.cn,REJECT
 HOST,res2.hubcloud.com.cn,REJECT
 HOST,res3.hubcloud.com.cn,REJECT
 HOST,resolve.umeng.com,REJECT
+HOST,resource-cmp.hismarttv.com,REJECT
 HOST,review.gdtimg.com,REJECT
 HOST,rlog.popin.cc,REJECT
 HOST,rms-drcn.platform.dbankcloud.cn,REJECT
@@ -894,6 +904,7 @@ HOST,v1-ad.video.yximgs.com,REJECT
 HOST,v2-ad.video.yximgs.com,REJECT
 HOST,v2-api-channel-launcher.hismarttv.com,REJECT
 HOST,v2.gdt.qq.com,REJECT
+HOST,v2.reachmax.cn,REJECT
 HOST,v2mi.gdt.qq.com,REJECT
 HOST,v3-ad.video.yximgs.com,REJECT
 HOST,v3.gdt.qq.com,REJECT

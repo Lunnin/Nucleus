@@ -3,9 +3,9 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:11:43
-# HOST-SUFFIX: 4429
-# TOTAL: 4429
+# UPDATED: 2026-11-05 13:41:47
+# HOST-SUFFIX: 4452
+# TOTAL: 4452
 
 HOST-SUFFIX,000webhost.com,PROXY
 HOST-SUFFIX,0rz.tw,PROXY
@@ -15,6 +15,7 @@ HOST-SUFFIX,10beasts.net,PROXY
 HOST-SUFFIX,10musume.com,PROXY
 HOST-SUFFIX,123av.com,PROXY
 HOST-SUFFIX,123av.me,PROXY
+HOST-SUFFIX,123av.org,PROXY
 HOST-SUFFIX,12bet.com,PROXY
 HOST-SUFFIX,12vpn.com,PROXY
 HOST-SUFFIX,12vpn.net,PROXY
@@ -67,6 +68,7 @@ HOST-SUFFIX,6parkbbs.com,PROXY
 HOST-SUFFIX,6parker.com,PROXY
 HOST-SUFFIX,6parknews.com,PROXY
 HOST-SUFFIX,7capture.com,PROXY
+HOST-SUFFIX,7x24hrs.com,PROXY
 HOST-SUFFIX,8-d.com,PROXY
 HOST-SUFFIX,85cc.us,PROXY
 HOST-SUFFIX,881903.com,PROXY
@@ -211,6 +213,7 @@ HOST-SUFFIX,anobii.com,PROXY
 HOST-SUFFIX,anonfiles.com,PROXY
 HOST-SUFFIX,anonymouse.org,PROXY
 HOST-SUFFIX,anthonycalzadilla.com,PROXY
+HOST-SUFFIX,anthropic.auth0.com,PROXY
 HOST-SUFFIX,anthropic.com,PROXY
 HOST-SUFFIX,antiwave.net,PROXY
 HOST-SUFFIX,antpool.com,PROXY
@@ -234,6 +237,7 @@ HOST-SUFFIX,api.pureapk.com,PROXY
 HOST-SUFFIX,api.recaptcha.net,PROXY
 HOST-SUFFIX,api.shuaiapi.com,PROXY
 HOST-SUFFIX,api.steampowered.com,PROXY
+HOST-SUFFIX,api.themoviedb.org,PROXY
 HOST-SUFFIX,apiary.io,PROXY
 HOST-SUFFIX,apigee.com,PROXY
 HOST-SUFFIX,apk.support,PROXY
@@ -411,6 +415,7 @@ HOST-SUFFIX,bigjapanesesex.com,PROXY
 HOST-SUFFIX,bignews.org,PROXY
 HOST-SUFFIX,bigone.com,PROXY
 HOST-SUFFIX,bild.de,PROXY
+HOST-SUFFIX,bilibili.tv,PROXY
 HOST-SUFFIX,bilinovel.com,PROXY
 HOST-SUFFIX,biliworld.com,PROXY
 HOST-SUFFIX,binance.com,PROXY
@@ -580,6 +585,7 @@ HOST-SUFFIX,broadpressinc.com,PROXY
 HOST-SUFFIX,brookings.edu,PROXY
 HOST-SUFFIX,brutaltgp.com,PROXY
 HOST-SUFFIX,bsky.app,PROXY
+HOST-SUFFIX,bsky.chat,PROXY
 HOST-SUFFIX,bsky.network,PROXY
 HOST-SUFFIX,bsky.social,PROXY
 HOST-SUFFIX,bt4g.org,PROXY
@@ -805,7 +811,10 @@ HOST-SUFFIX,ck101.com,PROXY
 HOST-SUFFIX,clashyun.com,PROXY
 HOST-SUFFIX,classicalguitarblog.net,PROXY
 HOST-SUFFIX,claude.ai,PROXY
+HOST-SUFFIX,claude.app,PROXY
 HOST-SUFFIX,claude.com,PROXY
+HOST-SUFFIX,claudemcpcontent.com,PROXY
+HOST-SUFFIX,claudeusercontent.com,PROXY
 HOST-SUFFIX,cldr.unicode.org,PROXY
 HOST-SUFFIX,clearsurance.com,PROXY
 HOST-SUFFIX,clementine-player.org,PROXY
@@ -867,6 +876,7 @@ HOST-SUFFIX,comparitech.com,PROXY
 HOST-SUFFIX,compileheart.com,PROXY
 HOST-SUFFIX,connect.facebook.net,PROXY
 HOST-SUFFIX,conoha.jp,PROXY
+HOST-SUFFIX,console.typesafe.ai,PROXY
 HOST-SUFFIX,contests.twilio.com,PROXY
 HOST-SUFFIX,cool18.com,PROXY
 HOST-SUFFIX,coolaler.com,PROXY
@@ -1422,6 +1432,7 @@ HOST-SUFFIX,g.ai,PROXY
 HOST-SUFFIX,g.co,PROXY
 HOST-SUFFIX,g0v.social,PROXY
 HOST-SUFFIX,g6hentai.com,PROXY
+HOST-SUFFIX,ga.jspm.io,PROXY
 HOST-SUFFIX,gab.com,PROXY
 HOST-SUFFIX,gabocorp.com,PROXY
 HOST-SUFFIX,gagaoolala.com,PROXY
@@ -2229,6 +2240,7 @@ HOST-SUFFIX,khc.edu.tw,PROXY
 HOST-SUFFIX,kichiku-doujinko.com,PROXY
 HOST-SUFFIX,kik.com,PROXY
 HOST-SUFFIX,killwall.com,PROXY
+HOST-SUFFIX,kimootoko.net,PROXY
 HOST-SUFFIX,kindle4rss.com,PROXY
 HOST-SUFFIX,kindleren.com,PROXY
 HOST-SUFFIX,kingdomsalvation.org,PROXY
@@ -2469,7 +2481,9 @@ HOST-SUFFIX,meridian-trust.org,PROXY
 HOST-SUFFIX,meripet.com,PROXY
 HOST-SUFFIX,merit-times.com.tw,PROXY
 HOST-SUFFIX,messenger.com,PROXY
+HOST-SUFFIX,meta.ai,PROXY
 HOST-SUFFIX,meta.com,PROXY
+HOST-SUFFIX,metaaivm.com,PROXY
 HOST-SUFFIX,metafilter.com,PROXY
 HOST-SUFFIX,metamask.io,PROXY
 HOST-SUFFIX,metart.com,PROXY
@@ -2509,6 +2523,7 @@ HOST-SUFFIX,mingshengbao.com,PROXY
 HOST-SUFFIX,minhhue.net,PROXY
 HOST-SUFFIX,miningpoolhub.com,PROXY
 HOST-SUFFIX,ministrybooks.org,PROXY
+HOST-SUFFIX,minkch.com,PROXY
 HOST-SUFFIX,minzhuzhongguo.org,PROXY
 HOST-SUFFIX,miraheze.org,PROXY
 HOST-SUFFIX,mirdc.org.tw,PROXY
@@ -2570,6 +2585,7 @@ HOST-SUFFIX,mos.ru,PROXY
 HOST-SUFFIX,mosavi.io,PROXY
 HOST-SUFFIX,motherless.com,PROXY
 HOST-SUFFIX,movements.org,PROXY
+HOST-SUFFIX,movie.eroterest.net,PROXY
 HOST-SUFFIX,moviefap.com,PROXY
 HOST-SUFFIX,mpettis.com,PROXY
 HOST-SUFFIX,mpfinance.com,PROXY
@@ -2703,6 +2719,9 @@ HOST-SUFFIX,nitter.net,PROXY
 HOST-SUFFIX,niu.moe,PROXY
 HOST-SUFFIX,niusnews.com,PROXY
 HOST-SUFFIX,njactb.org,PROXY
+HOST-SUFFIX,njav.com,PROXY
+HOST-SUFFIX,njav.tv,PROXY
+HOST-SUFFIX,njavtv.com,PROXY
 HOST-SUFFIX,nlfreevpn.com,PROXY
 HOST-SUFFIX,nmsl.website,PROXY
 HOST-SUFFIX,nnews.eu,PROXY
@@ -2956,6 +2975,7 @@ HOST-SUFFIX,plexvpn.pro,PROXY
 HOST-SUFFIX,plurk.com,PROXY
 HOST-SUFFIX,plus.codes,PROXY
 HOST-SUFFIX,pmatehunter.com,PROXY
+HOST-SUFFIX,po-kaki-to.com,PROXY
 HOST-SUFFIX,po2b.com,PROXY
 HOST-SUFFIX,podbean.com,PROXY
 HOST-SUFFIX,podcast.co,PROXY
@@ -3730,6 +3750,7 @@ HOST-SUFFIX,torlock.com,PROXY
 HOST-SUFFIX,torproject.org,PROXY
 HOST-SUFFIX,torrentgalaxy.to,PROXY
 HOST-SUFFIX,torrentkitty.tv,PROXY
+HOST-SUFFIX,torrentleech.org,PROXY
 HOST-SUFFIX,torrentprivacy.com,PROXY
 HOST-SUFFIX,torrentproject.se,PROXY
 HOST-SUFFIX,torrenty.org,PROXY
@@ -4359,6 +4380,7 @@ HOST-SUFFIX,youtubeeducation.com,PROXY
 HOST-SUFFIX,youtubegaming.com,PROXY
 HOST-SUFFIX,youtubekids.com,PROXY
 HOST-SUFFIX,youversion.com,PROXY
+HOST-SUFFIX,youversionapi.com,PROXY
 HOST-SUFFIX,youwin.com,PROXY
 HOST-SUFFIX,youxu.info,PROXY
 HOST-SUFFIX,yt.be,PROXY
@@ -4427,6 +4449,7 @@ HOST-SUFFIX,zootool.com,PROXY
 HOST-SUFFIX,zophar.net,PROXY
 HOST-SUFFIX,zorrovpn.com,PROXY
 HOST-SUFFIX,zozotown.com,PROXY
+HOST-SUFFIX,zozovideo.com,PROXY
 HOST-SUFFIX,zpn.im,PROXY
 HOST-SUFFIX,zspeeder.me,PROXY
 HOST-SUFFIX,zuo.la,PROXY

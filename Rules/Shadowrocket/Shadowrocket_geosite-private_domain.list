@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:16:49
-# DOMAIN: 12
+# UPDATED: 2026-11-05 13:43:55
+# DOMAIN: 14
 # HOST-SUFFIX: 118
-# TOTAL: 130
+# TOTAL: 132
 
 instant.arubanetworks.com
 setmeup.arubanetworks.com
@@ -16,6 +16,8 @@ www.asusrouter.com
 oasisauth.h3c.com
 routerlogin.com
 www.routerlogin.com
+localhost.weixin.qq.com
+localhost.work.weixin.qq.com
 tplogin.cn
 miwifi.com
 www.miwifi.com

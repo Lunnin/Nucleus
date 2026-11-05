@@ -3,9 +3,9 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-10-09 20:37:40
-# DOMAIN: 11
-# DOMAIN-SUFFIX: 17
+# UPDATED: 2026-11-05 13:30:34
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 18
 # TOTAL: 28
 
 payload:
@@ -14,7 +14,6 @@ payload:
   - DOMAIN,cdn-spotify-experiments.conductrics.com
   - DOMAIN,heads-ak-spotify-com.akamaized.net
   - DOMAIN,heads4-ak-spotify-com.akamaized.net
-  - DOMAIN,spotify.com.edgesuite.net
   - DOMAIN,spotify.map.fastly.net
   - DOMAIN,spotify.map.fastlylb.net
   - DOMAIN-SUFFIX,byspotify.com
@@ -34,6 +33,7 @@ payload:
   - DOMAIN-SUFFIX,spotifyforvendors.com
   - DOMAIN-SUFFIX,spotifyjobs.com
   - DOMAIN-SUFFIX,tospotify.com
+  - DOMAIN-SUFFIX,spotify.com.edgesuite.net
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adstudio-assets.scdn.co
   - DOMAIN,bloodhound.spotify.com

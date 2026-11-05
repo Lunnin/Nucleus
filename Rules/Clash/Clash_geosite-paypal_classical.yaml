@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-10-09 20:37:57
+# UPDATED: 2026-11-05 13:30:46
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 244
 # TOTAL: 245
@@ -147,7 +147,6 @@ payload:
   - DOMAIN-SUFFIX,paypal.me
   - DOMAIN-SUFFIX,paypal.so
   - DOMAIN-SUFFIX,paypal.us
-  - DOMAIN-SUFFIX,paypalbeacon.com
   - DOMAIN-SUFFIX,paypalbenefits.com
   - DOMAIN-SUFFIX,paypalbrasil.com
   - DOMAIN-SUFFIX,paypalcommunity.com
@@ -249,6 +248,7 @@ payload:
   - DOMAIN-SUFFIX,paypal.com.cn
   - DOMAIN-SUFFIX,paypal.net.cn
   - DOMAIN-SUFFIX,paypal.org.cn
+  - DOMAIN-SUFFIX,paypalbeacon.com
   - DOMAIN-SUFFIX,paypalcommunity.cn
   - DOMAIN-SUFFIX,paypalhere.cn
   - DOMAIN-SUFFIX,paypalhere.com.cn

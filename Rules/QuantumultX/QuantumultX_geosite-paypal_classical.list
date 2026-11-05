@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:11:20
+# UPDATED: 2026-11-05 13:41:27
 # HOST: 1
 # HOST-SUFFIX: 244
 # TOTAL: 245
@@ -146,7 +146,6 @@ HOST-SUFFIX,paypal.jp,PROXY
 HOST-SUFFIX,paypal.me,PROXY
 HOST-SUFFIX,paypal.so,PROXY
 HOST-SUFFIX,paypal.us,PROXY
-HOST-SUFFIX,paypalbeacon.com,PROXY
 HOST-SUFFIX,paypalbenefits.com,PROXY
 HOST-SUFFIX,paypalbrasil.com,PROXY
 HOST-SUFFIX,paypalcommunity.com,PROXY
@@ -248,6 +247,7 @@ HOST-SUFFIX,beibao.com.cn,PROXY
 HOST-SUFFIX,paypal.com.cn,PROXY
 HOST-SUFFIX,paypal.net.cn,PROXY
 HOST-SUFFIX,paypal.org.cn,PROXY
+HOST-SUFFIX,paypalbeacon.com,PROXY
 HOST-SUFFIX,paypalcommunity.cn,PROXY
 HOST-SUFFIX,paypalhere.cn,PROXY
 HOST-SUFFIX,paypalhere.com.cn,PROXY

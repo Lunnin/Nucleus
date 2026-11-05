@@ -3,9 +3,9 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:11:04
-# HOST: 11
-# HOST-SUFFIX: 17
+# UPDATED: 2026-11-05 13:41:15
+# HOST: 10
+# HOST-SUFFIX: 18
 # TOTAL: 28
 
 HOST,audio-ak-spotify-com.akamaized.net,PROXY
@@ -13,7 +13,6 @@ HOST,audio4-ak-spotify-com.akamaized.net,PROXY
 HOST,cdn-spotify-experiments.conductrics.com,PROXY
 HOST,heads-ak-spotify-com.akamaized.net,PROXY
 HOST,heads4-ak-spotify-com.akamaized.net,PROXY
-HOST,spotify.com.edgesuite.net,PROXY
 HOST,spotify.map.fastly.net,PROXY
 HOST,spotify.map.fastlylb.net,PROXY
 HOST-SUFFIX,byspotify.com,PROXY
@@ -33,6 +32,7 @@ HOST-SUFFIX,spotifyforbrands.com,PROXY
 HOST-SUFFIX,spotifyforvendors.com,PROXY
 HOST-SUFFIX,spotifyjobs.com,PROXY
 HOST-SUFFIX,tospotify.com,PROXY
+HOST-SUFFIX,spotify.com.edgesuite.net,PROXY
 HOST,adeventtracker.spotify.com,PROXY
 HOST,adstudio-assets.scdn.co,PROXY
 HOST,bloodhound.spotify.com,PROXY

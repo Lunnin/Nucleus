@@ -3,9 +3,9 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-10-09 20:46:53
-# DOMAIN-SUFFIX: 4429
-# TOTAL: 4429
+# UPDATED: 2026-11-05 13:32:49
+# DOMAIN-SUFFIX: 4452
+# TOTAL: 4452
 
 payload:
   - +.000webhost.com
@@ -16,6 +16,7 @@ payload:
   - +.10musume.com
   - +.123av.com
   - +.123av.me
+  - +.123av.org
   - +.12bet.com
   - +.12vpn.com
   - +.12vpn.net
@@ -68,6 +69,7 @@ payload:
   - +.6parker.com
   - +.6parknews.com
   - +.7capture.com
+  - +.7x24hrs.com
   - +.8-d.com
   - +.85cc.us
   - +.881903.com
@@ -212,6 +214,7 @@ payload:
   - +.anonfiles.com
   - +.anonymouse.org
   - +.anthonycalzadilla.com
+  - +.anthropic.auth0.com
   - +.anthropic.com
   - +.antiwave.net
   - +.antpool.com
@@ -235,6 +238,7 @@ payload:
   - +.api.recaptcha.net
   - +.api.shuaiapi.com
   - +.api.steampowered.com
+  - +.api.themoviedb.org
   - +.apiary.io
   - +.apigee.com
   - +.apk.support
@@ -412,6 +416,7 @@ payload:
   - +.bignews.org
   - +.bigone.com
   - +.bild.de
+  - +.bilibili.tv
   - +.bilinovel.com
   - +.biliworld.com
   - +.binance.com
@@ -581,6 +586,7 @@ payload:
   - +.brookings.edu
   - +.brutaltgp.com
   - +.bsky.app
+  - +.bsky.chat
   - +.bsky.network
   - +.bsky.social
   - +.bt4g.org
@@ -806,7 +812,10 @@ payload:
   - +.clashyun.com
   - +.classicalguitarblog.net
   - +.claude.ai
+  - +.claude.app
   - +.claude.com
+  - +.claudemcpcontent.com
+  - +.claudeusercontent.com
   - +.cldr.unicode.org
   - +.clearsurance.com
   - +.clementine-player.org
@@ -868,6 +877,7 @@ payload:
   - +.compileheart.com
   - +.connect.facebook.net
   - +.conoha.jp
+  - +.console.typesafe.ai
   - +.contests.twilio.com
   - +.cool18.com
   - +.coolaler.com
@@ -1423,6 +1433,7 @@ payload:
   - +.g.co
   - +.g0v.social
   - +.g6hentai.com
+  - +.ga.jspm.io
   - +.gab.com
   - +.gabocorp.com
   - +.gagaoolala.com
@@ -2230,6 +2241,7 @@ payload:
   - +.kichiku-doujinko.com
   - +.kik.com
   - +.killwall.com
+  - +.kimootoko.net
   - +.kindle4rss.com
   - +.kindleren.com
   - +.kingdomsalvation.org
@@ -2470,7 +2482,9 @@ payload:
   - +.meripet.com
   - +.merit-times.com.tw
   - +.messenger.com
+  - +.meta.ai
   - +.meta.com
+  - +.metaaivm.com
   - +.metafilter.com
   - +.metamask.io
   - +.metart.com
@@ -2510,6 +2524,7 @@ payload:
   - +.minhhue.net
   - +.miningpoolhub.com
   - +.ministrybooks.org
+  - +.minkch.com
   - +.minzhuzhongguo.org
   - +.miraheze.org
   - +.mirdc.org.tw
@@ -2571,6 +2586,7 @@ payload:
   - +.mosavi.io
   - +.motherless.com
   - +.movements.org
+  - +.movie.eroterest.net
   - +.moviefap.com
   - +.mpettis.com
   - +.mpfinance.com
@@ -2704,6 +2720,9 @@ payload:
   - +.niu.moe
   - +.niusnews.com
   - +.njactb.org
+  - +.njav.com
+  - +.njav.tv
+  - +.njavtv.com
   - +.nlfreevpn.com
   - +.nmsl.website
   - +.nnews.eu
@@ -2957,6 +2976,7 @@ payload:
   - +.plurk.com
   - +.plus.codes
   - +.pmatehunter.com
+  - +.po-kaki-to.com
   - +.po2b.com
   - +.podbean.com
   - +.podcast.co
@@ -3731,6 +3751,7 @@ payload:
   - +.torproject.org
   - +.torrentgalaxy.to
   - +.torrentkitty.tv
+  - +.torrentleech.org
   - +.torrentprivacy.com
   - +.torrentproject.se
   - +.torrenty.org
@@ -4360,6 +4381,7 @@ payload:
   - +.youtubegaming.com
   - +.youtubekids.com
   - +.youversion.com
+  - +.youversionapi.com
   - +.youwin.com
   - +.youxu.info
   - +.yt.be
@@ -4428,6 +4450,7 @@ payload:
   - +.zophar.net
   - +.zorrovpn.com
   - +.zozotown.com
+  - +.zozovideo.com
   - +.zpn.im
   - +.zspeeder.me
   - +.zuo.la

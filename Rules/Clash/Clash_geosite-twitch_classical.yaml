@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-10-09 20:37:17
-# DOMAIN: 26
+# UPDATED: 2026-11-05 13:30:24
+# DOMAIN: 27
 # DOMAIN-SUFFIX: 8
-# TOTAL: 34
+# TOTAL: 35
 
 payload:
   - DOMAIN,d1g1f25tn8m2e6.cloudfront.net
@@ -27,6 +27,7 @@ payload:
   - DOMAIN,d36nr0u3xmc4mm.cloudfront.net
   - DOMAIN,d3aqoihi2n8ty8.cloudfront.net
   - DOMAIN,d3c27h4odz752x.cloudfront.net
+  - DOMAIN,d3stzm2eumvgb4.cloudfront.net
   - DOMAIN,d3vd9lfkzbru3h.cloudfront.net
   - DOMAIN,d6d4ismr40iw.cloudfront.net
   - DOMAIN,d6tizftlrpuof.cloudfront.net

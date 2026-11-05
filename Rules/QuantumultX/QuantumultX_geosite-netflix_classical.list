@@ -3,12 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:10:55
-# HOST: 1
-# HOST-SUFFIX: 23
+# UPDATED: 2026-11-05 13:41:09
+# HOST-SUFFIX: 24
 # TOTAL: 24
 
-HOST,netflix.com.edgesuite.net,PROXY
 HOST-SUFFIX,fast.com,PROXY
 HOST-SUFFIX,netflix.ca,PROXY
 HOST-SUFFIX,netflix.com,PROXY
@@ -32,3 +30,4 @@ HOST-SUFFIX,netflixdnstest7.com,PROXY
 HOST-SUFFIX,netflixdnstest8.com,PROXY
 HOST-SUFFIX,netflixdnstest9.com,PROXY
 HOST-SUFFIX,netflixdnstest10.com,PROXY
+HOST-SUFFIX,netflix.com.edgesuite.net,PROXY

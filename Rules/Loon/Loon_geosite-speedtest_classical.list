@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Loon 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:02:15
+# UPDATED: 2026-11-05 13:38:07
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 12
-# TOTAL: 13
+# DOMAIN-SUFFIX: 19
+# TOTAL: 20
 
 DOMAIN,www.speedtest.net.cdn.cloudflare.net
 DOMAIN-SUFFIX,cdnst.net
@@ -16,8 +16,15 @@ DOMAIN-SUFFIX,ekahau.com
 DOMAIN-SUFFIX,ookla.com
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,pingtest.net
+DOMAIN-SUFFIX,speedtest.app
+DOMAIN-SUFFIX,speedtest.cc
 DOMAIN-SUFFIX,speedtest.co
+DOMAIN-SUFFIX,speedtest.ee
+DOMAIN-SUFFIX,speedtest.in
+DOMAIN-SUFFIX,speedtest.me
 DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtest.ng
+DOMAIN-SUFFIX,speedtest.tv
 DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-SUFFIX,webtest.net
 DOMAIN-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk

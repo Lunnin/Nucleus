@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:11:26
+# UPDATED: 2026-11-05 13:41:32
 # HOST: 12
-# HOST-SUFFIX: 234
-# TOTAL: 246
+# HOST-SUFFIX: 235
+# TOTAL: 247
 
 HOST,d1v5ir2lpwr8os.cloudfront.net,DIRECT
 HOST,d22qjgkvxw22r6.cloudfront.net,DIRECT
@@ -27,7 +27,7 @@ HOST-SUFFIX,imdb,DIRECT
 HOST-SUFFIX,aws,DIRECT
 HOST-SUFFIX,amazon,DIRECT
 HOST-SUFFIX,kindle.com,DIRECT
-HOST-SUFFIX,aboutamazon.es,DIRECT
+HOST-SUFFIX,amazonsdi.com,DIRECT
 HOST-SUFFIX,aboutamazon.fr,DIRECT
 HOST-SUFFIX,aboutamazon.in,DIRECT
 HOST-SUFFIX,aboutamazon.it,DIRECT
@@ -68,13 +68,13 @@ HOST-SUFFIX,amazon.lu,DIRECT
 HOST-SUFFIX,amazon.nl,DIRECT
 HOST-SUFFIX,amazon.pl,DIRECT
 HOST-SUFFIX,amazon.red,DIRECT
-HOST-SUFFIX,amazon.sa,DIRECT
+HOST-SUFFIX,kindle.jp,DIRECT
 HOST-SUFFIX,amazon.se,DIRECT
 HOST-SUFFIX,amazon.sg,DIRECT
 HOST-SUFFIX,amazonalexavoxcon.com,DIRECT
 HOST-SUFFIX,amazonauthorinsights.com,DIRECT
 HOST-SUFFIX,amazonbusiness.org,DIRECT
-HOST-SUFFIX,amazonbusinessblog.com,DIRECT
+HOST-SUFFIX,kindleproject.com,DIRECT
 HOST-SUFFIX,amazondevicesupport.com,DIRECT
 HOST-SUFFIX,amazonfctours.com,DIRECT
 HOST-SUFFIX,amazonianblog.com,DIRECT
@@ -84,13 +84,13 @@ HOST-SUFFIX,amazonliterarypartnership.com,DIRECT
 HOST-SUFFIX,amazonlumberyard.wang,DIRECT
 HOST-SUFFIX,amazonpay.com,DIRECT
 HOST-SUFFIX,amazonpay.in,DIRECT
-HOST-SUFFIX,amazonsdi.com,DIRECT
+HOST-SUFFIX,kindle.in,DIRECT
 HOST-SUFFIX,amazonstudiosguilds.com,DIRECT
 HOST-SUFFIX,amazonvideodirect.com,DIRECT
 HOST-SUFFIX,amzn.asia,DIRECT
 HOST-SUFFIX,amzn.com,DIRECT
 HOST-SUFFIX,amzn.to,DIRECT
-HOST-SUFFIX,kindle.jp,DIRECT
+HOST-SUFFIX,amznl.com,DIRECT
 HOST-SUFFIX,associates-amazon.com,DIRECT
 HOST-SUFFIX,gameon-masters.com,DIRECT
 HOST-SUFFIX,gdansk-amazon.com,DIRECT
@@ -105,16 +105,16 @@ HOST-SUFFIX,yamaxun.com,DIRECT
 HOST-SUFFIX,alexa.com,DIRECT
 HOST-SUFFIX,audible.com,DIRECT
 HOST-SUFFIX,createspace.com,DIRECT
-HOST-SUFFIX,kindle.in,DIRECT
+HOST-SUFFIX,aboutamazon.es,DIRECT
 HOST-SUFFIX,kindle.it,DIRECT
 HOST-SUFFIX,kindleoasis.com,DIRECT
 HOST-SUFFIX,aboutamazon.de,DIRECT
 HOST-SUFFIX,kindle.de,DIRECT
 HOST-SUFFIX,kindle.es,DIRECT
 HOST-SUFFIX,kindle.fr,DIRECT
-HOST-SUFFIX,amznl.com,DIRECT
+HOST-SUFFIX,amazonbusinessblog.com,DIRECT
 HOST-SUFFIX,aboutamazon.eu,DIRECT
-HOST-SUFFIX,kindleproject.com,DIRECT
+HOST-SUFFIX,amazon.sa,DIRECT
 HOST-SUFFIX,kindleoasisnews.com,DIRECT
 HOST-SUFFIX,kindleoasis.info,DIRECT
 HOST-SUFFIX,kindleoasis.jp,DIRECT
@@ -133,6 +133,7 @@ HOST-SUFFIX,primevideo.com,DIRECT
 HOST-SUFFIX,primevideo.info,DIRECT
 HOST-SUFFIX,primevideo.org,DIRECT
 HOST-SUFFIX,primevideo.tv,DIRECT
+HOST-SUFFIX,pv-cdn.net,DIRECT
 HOST-SUFFIX,awswaf.com,DIRECT
 HOST-SUFFIX,wfm.com,DIRECT
 HOST-SUFFIX,wholecitiesfoundation.org,DIRECT

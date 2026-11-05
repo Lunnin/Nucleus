@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 RULE-SET 类型
-# UPDATED: 2026-10-09 21:16:10
+# UPDATED: 2026-11-05 13:43:12
 # DOMAIN: 134
 # DOMAIN-SUFFIX: 126
 # TOTAL: 260
@@ -259,12 +259,12 @@ DOMAIN-SUFFIX,compresspdf.new
 DOMAIN-SUFFIX,pdf.new
 DOMAIN-SUFFIX,sign.new
 DOMAIN-SUFFIX,scene7.com
-DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,typekit.com
 DOMAIN-SUFFIX,typekit.net
 DOMAIN-SUFFIX,mageconf.com.ua
 DOMAIN-SUFFIX,marketo.co.uk
 DOMAIN-SUFFIX,adobedc.cn
+DOMAIN-SUFFIX,adobestats.io
 DOMAIN-SUFFIX,advertising.adobe.com
 DOMAIN-SUFFIX,demdex.net
 DOMAIN-SUFFIX,tubemogul.com

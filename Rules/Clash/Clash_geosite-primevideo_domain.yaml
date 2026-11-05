@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-10-09 20:46:01
+# UPDATED: 2026-11-05 13:32:13
 # DOMAIN: 10
-# DOMAIN-SUFFIX: 13
-# TOTAL: 23
+# DOMAIN-SUFFIX: 14
+# TOTAL: 24
 
 payload:
   - d1v5ir2lpwr8os.cloudfront.net
@@ -29,6 +29,7 @@ payload:
   - +.primevideo.info
   - +.primevideo.org
   - +.primevideo.tv
+  - +.pv-cdn.net
   - +.prod.service.minerva.devices.a2z.com
   - +.amazonprimevideo.cn
   - +.amazonprimevideo.com.cn

@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-10-09 20:46:12
-# DOMAIN: 59
+# UPDATED: 2026-11-05 13:32:16
+# DOMAIN: 52
 # DOMAIN-SUFFIX: 31
-# TOTAL: 90
+# TOTAL: 83
 
 payload:
   - plex.llon.net
@@ -20,6 +20,7 @@ payload:
   - emby.prprcloud.com
   - emby.nyancat.net
   - emby.plusmedia.site
+  - emby-sg.plusmedia.site
   - emby-cf.plusmedia.site
   - emby.xeton.dev
   - jellyfin.xeton.dev
@@ -42,14 +43,6 @@ payload:
   - ru.odysseyplus.site
   - line.emby.men
   - emby.run
-  - emby.plusmedia.site
-  - emby-sg.plusmedia.site
-  - emby-cf.plusmedia.site
-  - emby.xeton.dev
-  - jellyfin.xeton.dev
-  - movie.xeton.dev
-  - servers.xeton.dev
-  - embyserver.ga
   - jmsooo.com
   - cf.jmsooo.com
   - hk.jmsooo.com
@@ -68,34 +61,34 @@ payload:
   - emby.p-p.men
   - emby.aiyowei.ml
   - cc.ccemby.tk
-  - +.pololine.ml
-  - +.nvidia.rip
+  - +.poloemby.xyz
+  - +.misakaf.org
   - +.sfcj.org
   - +.uhdnow.com
   - +.embyplus.club
   - +.404.sb
   - +.4545.cf
   - +.blueseacdn.com
-  - +.yunti.online
-  - +.loseremby.org
+  - +.emby.ml
   - +.plex.direct
   - +.texon.fans
   - +.ju.dog
   - +.123456.al
+  - +.mius.uk
+  - +.yunti.online
   - +.hongxingyunmovie.vip
-  - +.misakaf.org
-  - +.emby.ml
-  - +.poloemby.xyz
+  - +.loseremby.org
   - +.gfwemby.org
+  - +.pololine.ml
   - +.nebula-emby.com
   - +.feverss.cloud
-  - +.mius.uk
+  - +.nvidia.rip
   - +.media-1.co.uk
   - +.sptv.ii00.cc
   - +.sgtv.ii00.cc
   - +.cn-music.mefun.vip
-  - +.stream.synn.cc
-  - +.emby1.69yun69.com
   - +.stream.ntrrr.top
+  - +.emby1.69yun69.com
+  - +.stream.synn.cc
   - +.server2.cn2gias.uk
   - +.singularity.deja-vu.beauty

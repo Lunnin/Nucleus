@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-10-09 21:10:47
+# UPDATED: 2026-11-05 13:41:04
 # HOST: 1
-# HOST-SUFFIX: 12
-# TOTAL: 13
+# HOST-SUFFIX: 19
+# TOTAL: 20
 
 HOST,www.speedtest.net.cdn.cloudflare.net,PROXY
 HOST-SUFFIX,cdnst.net,PROXY
@@ -16,8 +16,15 @@ HOST-SUFFIX,ekahau.com,PROXY
 HOST-SUFFIX,ookla.com,PROXY
 HOST-SUFFIX,ooklaserver.net,PROXY
 HOST-SUFFIX,pingtest.net,PROXY
+HOST-SUFFIX,speedtest.app,PROXY
+HOST-SUFFIX,speedtest.cc,PROXY
 HOST-SUFFIX,speedtest.co,PROXY
+HOST-SUFFIX,speedtest.ee,PROXY
+HOST-SUFFIX,speedtest.in,PROXY
+HOST-SUFFIX,speedtest.me,PROXY
 HOST-SUFFIX,speedtest.net,PROXY
+HOST-SUFFIX,speedtest.ng,PROXY
+HOST-SUFFIX,speedtest.tv,PROXY
 HOST-SUFFIX,speedtestcustom.com,PROXY
 HOST-SUFFIX,webtest.net,PROXY
 HOST-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk,PROXY

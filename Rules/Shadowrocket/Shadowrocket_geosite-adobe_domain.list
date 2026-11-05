@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:17:54
+# UPDATED: 2026-11-05 13:44:41
 # DOMAIN: 134
 # HOST-SUFFIX: 126
 # TOTAL: 260
@@ -259,12 +259,12 @@ wwis-dubc1-vip99.adobe.com
 .pdf.new
 .sign.new
 .scene7.com
-.adobestats.io
 .typekit.com
 .typekit.net
 .mageconf.com.ua
 .marketo.co.uk
 .adobedc.cn
+.adobestats.io
 .advertising.adobe.com
 .demdex.net
 .tubemogul.com

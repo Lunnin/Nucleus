@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 RULE-SET 类型
-# UPDATED: 2026-10-09 21:16:12
+# UPDATED: 2026-11-05 13:43:13
 # DOMAIN: 12
-# DOMAIN-SUFFIX: 234
-# TOTAL: 246
+# DOMAIN-SUFFIX: 235
+# TOTAL: 247
 
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net
@@ -27,7 +27,7 @@ DOMAIN-SUFFIX,imdb
 DOMAIN-SUFFIX,aws
 DOMAIN-SUFFIX,amazon
 DOMAIN-SUFFIX,kindle.com
-DOMAIN-SUFFIX,aboutamazon.es
+DOMAIN-SUFFIX,amazonsdi.com
 DOMAIN-SUFFIX,aboutamazon.fr
 DOMAIN-SUFFIX,aboutamazon.in
 DOMAIN-SUFFIX,aboutamazon.it
@@ -68,13 +68,13 @@ DOMAIN-SUFFIX,amazon.lu
 DOMAIN-SUFFIX,amazon.nl
 DOMAIN-SUFFIX,amazon.pl
 DOMAIN-SUFFIX,amazon.red
-DOMAIN-SUFFIX,amazon.sa
+DOMAIN-SUFFIX,kindle.jp
 DOMAIN-SUFFIX,amazon.se
 DOMAIN-SUFFIX,amazon.sg
 DOMAIN-SUFFIX,amazonalexavoxcon.com
 DOMAIN-SUFFIX,amazonauthorinsights.com
 DOMAIN-SUFFIX,amazonbusiness.org
-DOMAIN-SUFFIX,amazonbusinessblog.com
+DOMAIN-SUFFIX,kindleproject.com
 DOMAIN-SUFFIX,amazondevicesupport.com
 DOMAIN-SUFFIX,amazonfctours.com
 DOMAIN-SUFFIX,amazonianblog.com
@@ -84,13 +84,13 @@ DOMAIN-SUFFIX,amazonliterarypartnership.com
 DOMAIN-SUFFIX,amazonlumberyard.wang
 DOMAIN-SUFFIX,amazonpay.com
 DOMAIN-SUFFIX,amazonpay.in
-DOMAIN-SUFFIX,amazonsdi.com
+DOMAIN-SUFFIX,kindle.in
 DOMAIN-SUFFIX,amazonstudiosguilds.com
 DOMAIN-SUFFIX,amazonvideodirect.com
 DOMAIN-SUFFIX,amzn.asia
 DOMAIN-SUFFIX,amzn.com
 DOMAIN-SUFFIX,amzn.to
-DOMAIN-SUFFIX,kindle.jp
+DOMAIN-SUFFIX,amznl.com
 DOMAIN-SUFFIX,associates-amazon.com
 DOMAIN-SUFFIX,gameon-masters.com
 DOMAIN-SUFFIX,gdansk-amazon.com
@@ -105,16 +105,16 @@ DOMAIN-SUFFIX,yamaxun.com
 DOMAIN-SUFFIX,alexa.com
 DOMAIN-SUFFIX,audible.com
 DOMAIN-SUFFIX,createspace.com
-DOMAIN-SUFFIX,kindle.in
+DOMAIN-SUFFIX,aboutamazon.es
 DOMAIN-SUFFIX,kindle.it
 DOMAIN-SUFFIX,kindleoasis.com
 DOMAIN-SUFFIX,aboutamazon.de
 DOMAIN-SUFFIX,kindle.de
 DOMAIN-SUFFIX,kindle.es
 DOMAIN-SUFFIX,kindle.fr
-DOMAIN-SUFFIX,amznl.com
+DOMAIN-SUFFIX,amazonbusinessblog.com
 DOMAIN-SUFFIX,aboutamazon.eu
-DOMAIN-SUFFIX,kindleproject.com
+DOMAIN-SUFFIX,amazon.sa
 DOMAIN-SUFFIX,kindleoasisnews.com
 DOMAIN-SUFFIX,kindleoasis.info
 DOMAIN-SUFFIX,kindleoasis.jp
@@ -133,6 +133,7 @@ DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,primevideo.info
 DOMAIN-SUFFIX,primevideo.org
 DOMAIN-SUFFIX,primevideo.tv
+DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,awswaf.com
 DOMAIN-SUFFIX,wfm.com
 DOMAIN-SUFFIX,wholecitiesfoundation.org

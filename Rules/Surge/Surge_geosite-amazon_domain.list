@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Surge 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:25:41
+# UPDATED: 2026-11-05 13:47:45
 # DOMAIN: 12
-# HOST-SUFFIX: 234
-# TOTAL: 246
+# HOST-SUFFIX: 235
+# TOTAL: 247
 
 d1v5ir2lpwr8os.cloudfront.net
 d22qjgkvxw22r6.cloudfront.net
@@ -27,7 +27,7 @@ static.siege-amazon.com
 .aws
 .amazon
 .kindle.com
-.aboutamazon.es
+.amazonsdi.com
 .aboutamazon.fr
 .aboutamazon.in
 .aboutamazon.it
@@ -68,13 +68,13 @@ static.siege-amazon.com
 .amazon.nl
 .amazon.pl
 .amazon.red
-.amazon.sa
+.kindle.jp
 .amazon.se
 .amazon.sg
 .amazonalexavoxcon.com
 .amazonauthorinsights.com
 .amazonbusiness.org
-.amazonbusinessblog.com
+.kindleproject.com
 .amazondevicesupport.com
 .amazonfctours.com
 .amazonianblog.com
@@ -84,13 +84,13 @@ static.siege-amazon.com
 .amazonlumberyard.wang
 .amazonpay.com
 .amazonpay.in
-.amazonsdi.com
+.kindle.in
 .amazonstudiosguilds.com
 .amazonvideodirect.com
 .amzn.asia
 .amzn.com
 .amzn.to
-.kindle.jp
+.amznl.com
 .associates-amazon.com
 .gameon-masters.com
 .gdansk-amazon.com
@@ -105,16 +105,16 @@ static.siege-amazon.com
 .alexa.com
 .audible.com
 .createspace.com
-.kindle.in
+.aboutamazon.es
 .kindle.it
 .kindleoasis.com
 .aboutamazon.de
 .kindle.de
 .kindle.es
 .kindle.fr
-.amznl.com
+.amazonbusinessblog.com
 .aboutamazon.eu
-.kindleproject.com
+.amazon.sa
 .kindleoasisnews.com
 .kindleoasis.info
 .kindleoasis.jp
@@ -133,6 +133,7 @@ static.siege-amazon.com
 .primevideo.info
 .primevideo.org
 .primevideo.tv
+.pv-cdn.net
 .awswaf.com
 .wfm.com
 .wholecitiesfoundation.org

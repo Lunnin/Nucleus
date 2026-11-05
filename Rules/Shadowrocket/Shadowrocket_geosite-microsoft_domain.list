@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:17:59
-# DOMAIN: 114
-# HOST-SUFFIX: 635
-# TOTAL: 749
+# UPDATED: 2026-11-05 13:44:46
+# DOMAIN: 117
+# HOST-SUFFIX: 638
+# TOTAL: 755
 
 img-prod-cms-rt-microsoft-com.akamaized.net
 img-s-msn-com.akamaized.net
@@ -15,7 +15,11 @@ officecdn-microsoft-com.akamaized.net
 statics-marketingsites-eas-ms-com.akamaized.net
 statics-marketingsites-eus-ms-com.akamaized.net
 statics-marketingsites-wcus-ms-com.akamaized.net
-flightsimulator.azureedge.net
+crl.microsoft.com
+mscrl.microsoft.com
+ocsp.microsoft.com
+oneocsp.microsoft.com
+www.microsoft.com
 prodforza.blob.core.windows.net
 azure.microsoft.com
 azuremarketplace.microsoft.com
@@ -65,11 +69,6 @@ vscode-sync.trafficmanager.net
 vscode.blob.core.windows.net
 vscode.search.windows.net
 vsmarketplacebadge.apphb.com
-crl.microsoft.com
-mscrl.microsoft.com
-ocsp.microsoft.com
-oneocsp.microsoft.com
-www.microsoft.com
 .microsoft
 .hotmail
 .office
@@ -80,11 +79,11 @@ www.microsoft.com
 .xbox
 .onedriveupdater
 .onedrive
-.microsoftnews.org
-.visualstudio.eu
+.microsoftnewsforkids.com
+.mshome.net
 .microsoft.com
 .microsoft.cz
-.microsoftnewskids.org
+.microsoft.de
 .microsoft.dk
 .microsoft.ee
 .microsoft.es
@@ -118,9 +117,6 @@ www.microsoft.com
 .a-msedge.net
 .aka.ms
 .ankarazirvesi2018.com
-.applicationinsights.io
-.applicationinsights.net
-.aria.ms
 .asp.net
 .aspnetcdn.com
 .binads.com
@@ -232,9 +228,10 @@ www.microsoft.com
 .msfteducation.ca
 .msftncsi.com
 .msftnet.org
+.msftstatic.com
 .msgamesresearch.com
 .msgamestudios.com
-.mshome.net
+.microsoftnewskids.org
 .msidentity.com
 .msocdn.com
 .msturing.org
@@ -249,7 +246,7 @@ www.microsoft.com
 .office.net
 .office365.com
 .onenote.com
-.onenote.net
+.microsoftnewskids.net
 .onestore.ms
 .opticsforthecloud.net
 .outingsapp.com
@@ -260,7 +257,7 @@ www.microsoft.com
 .powerautomate.com
 .powerbi.com
 .powershellgallery.com
-.msnewskids.com
+.projectmurphy.net
 .projectsangam.com
 .pxt.io
 .s-dc-msedge.net
@@ -313,22 +310,23 @@ www.microsoft.com
 .winhec.com
 .winhec.net
 .yammer.com
-.microsoftnews.cc
-.microsoftnews.com
 .msocsp.com
+.microsoftnews.cc
 .xamarin.com
+.vscodeedu.com
+.microsoftnews.com
 .microsoftnews.net
+.microsoftnews.org
 .microsoft.ch
-.microsoftnewsforkids.com
 .microsoftnewsforkids.net
 .microsoftnewsforkids.org
 .microsoftnewskids.com
-.microsoftnewskids.net
-.microsoft.de
+.onenote.net
 .microsoft.cl
-.projectmurphy.net
-.msnewskids.net
 .msnewskids.org
+.msnewskids.com
+.msnewskids.net
+.msn.com
 .msnkids.com
 .microsoftstart.com
 .start.com
@@ -338,7 +336,6 @@ www.microsoft.com
 .sharepoint.cn
 .livefilestore.com
 .1drv.com
-.vscodeedu.com
 .vscodeedu.app
 .vscode.dev
 .vscode-webview.net
@@ -346,7 +343,8 @@ www.microsoft.com
 .vscode-cdn.net
 .vsassets.io
 .visualstudio.net
-.msn.com
+.visualstudio.eu
+.visualstudio.com
 .microsoft.by
 .gamepass.com
 .orithegame.com
@@ -371,8 +369,12 @@ www.microsoft.com
 .xboxservices.com
 .xboxstudios.com
 .xbx.lv
-.asobostudio.com
-.flightsimulator.com
+.callersbane.com
+.minecraft-services.net
+.minecraft.net
+.minecraftservices.com
+.minecraftshop.com
+.mojang.com
 .beth.games
 .bethesda.net
 .bethesdagamestudios.com
@@ -383,12 +385,6 @@ www.microsoft.com
 .forzamotorsport.net
 .forzaracingchampionship.com
 .forzarc.com
-.callersbane.com
-.minecraft-services.net
-.minecraft.net
-.minecraftservices.com
-.minecraftshop.com
-.mojang.com
 .microsoft.be
 .aadrm.com
 .azure-api.net
@@ -450,7 +446,7 @@ www.microsoft.com
 .azure-dns.net
 .azure-dns.org
 .microsoft.az
-.masalladeloslimites.com
+.flipwithsurface.com
 .microsoftpartnersolutions.com
 .bing123.com
 .bingagencyawards.com
@@ -458,27 +454,28 @@ www.microsoft.com
 .bingapistatistics.com
 .bingparachute.com
 .bingsandbox.com
+.bingstatic.com
 .bingvisualsearch.com
 .bingworld.com
 .bluehatnights.com
 .dictate.ms
-.flipwithsurface.com
 .bing.com
 .bing.net
+.masalladeloslimites.com
+.office365love.com
 .microsoftdiplomados.com
-.microsoft-give.com
 .microsoftlatamholiday.com
 .microsoftmxfilantropia.com
-.microsoftcloudsummit.com
+.microsoft-give.com
 .msunlimitedcloudsummit.com
-.office365love.com
+.microsoftcloudsummit.com
 .office365tw.com
 .renovacionoffice.com
 .sprinklesapp.com
 .copilot-stg.com
 .copilot.com
-.visualstudio.com
 .visualstudio.co
+.visualstudio-staging.com
 .atom.io
 .dependabot.com
 .gh.io
@@ -506,10 +503,10 @@ www.microsoft.com
 .opensource.guide
 .repo.new
 .thegithubshop.com
+.githubcopilot.com
 .npm.community
 .npmjs.com
 .npmjs.org
-.githubcopilot.com
 .adaptivecards.io
 .api-extractor.com
 .apisof.net
@@ -550,13 +547,16 @@ www.microsoft.com
 .uwpcommunitytoolkit.com
 .vfsforgit.com
 .vfsforgit.org
-.visualstudio-staging.com
 .skypedata.akadns.net
-.visualstudio.co.uk
 .live.com.au
+.visualstudio.co.uk
 .spoprod-a.akamaihd.net
 .skype-edf.akadns.net
 .microsoftstore.com.hk
+.applicationinsights.io
+.applicationinsights.net
+.aria.ms
+.data.microsoft.com
 .dynamics.cn
 .engkoo.com
 .lync.cn
@@ -591,6 +591,7 @@ www.microsoft.com
 .powerautomate.cn
 .powerbi.cn
 .sharepoint.cn
+.telemetry.microsoft.com
 .clarity.ms
 .microsoftads.com
 .msads.net
@@ -690,6 +691,7 @@ windbg.download.prss.microsoft.com
 .chinacloudapp.cn
 .chinacloudsites.cn
 .hdinsightservices.cn
+.in.applicationinsights.azure.com
 .management-azure-devices-provisioning.cn
 .management-azure-devices.cn
 .mcchcdn.com
@@ -729,6 +731,8 @@ windbg.download.prss.microsoft.com
 .azchcdnq.com
 .azchcdnr.com
 .azchcdns.com
+dc.applicationinsights.azure.com
+live.applicationinsights.azure.com
 .azure-dns.cn
 .azure-dns-1.cn
 .azure-dns-2.cn
@@ -756,4 +760,6 @@ copilot-telemetry.githubusercontent.com
 .microsoftreactor.cn
 .microsoftreactor.com.cn
 .reactorms.com.cn
+dc.services.visualstudio.com
 download.visualstudio.microsoft.com
+rt.services.visualstudio.com

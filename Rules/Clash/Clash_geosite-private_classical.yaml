@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-10-09 20:36:03
-# DOMAIN: 12
+# UPDATED: 2026-11-05 13:30:05
+# DOMAIN: 14
 # DOMAIN-SUFFIX: 118
-# TOTAL: 130
+# TOTAL: 132
 
 payload:
   - DOMAIN,instant.arubanetworks.com
@@ -17,6 +17,8 @@ payload:
   - DOMAIN,oasisauth.h3c.com
   - DOMAIN,routerlogin.com
   - DOMAIN,www.routerlogin.com
+  - DOMAIN,localhost.weixin.qq.com
+  - DOMAIN,localhost.work.weixin.qq.com
   - DOMAIN,tplogin.cn
   - DOMAIN,miwifi.com
   - DOMAIN,www.miwifi.com

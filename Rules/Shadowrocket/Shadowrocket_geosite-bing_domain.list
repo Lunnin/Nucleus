@@ -3,14 +3,14 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:17:53
+# UPDATED: 2026-11-05 13:44:39
 # DOMAIN: 2
-# HOST-SUFFIX: 38
-# TOTAL: 40
+# HOST-SUFFIX: 39
+# TOTAL: 41
 
 location.microsoft.com
 .bing
-.masalladeloslimites.com
+.flipwithsurface.com
 .microsoftpartnersolutions.com
 .bing123.com
 .bingagencyawards.com
@@ -18,20 +18,21 @@ location.microsoft.com
 .bingapistatistics.com
 .bingparachute.com
 .bingsandbox.com
+.bingstatic.com
 .bingvisualsearch.com
 .bingworld.com
 .bluehatnights.com
 .dictate.ms
-.flipwithsurface.com
 .bing.com
 .bing.net
+.masalladeloslimites.com
+.office365love.com
 .microsoftdiplomados.com
-.microsoft-give.com
 .microsoftlatamholiday.com
 .microsoftmxfilantropia.com
-.microsoftcloudsummit.com
+.microsoft-give.com
 .msunlimitedcloudsummit.com
-.office365love.com
+.microsoftcloudsummit.com
 .office365tw.com
 .renovacionoffice.com
 .sprinklesapp.com

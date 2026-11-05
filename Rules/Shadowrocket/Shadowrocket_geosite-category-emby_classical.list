@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 RULE-SET 类型
-# UPDATED: 2026-10-09 21:15:25
-# DOMAIN: 59
+# UPDATED: 2026-11-05 13:42:55
+# DOMAIN: 52
 # DOMAIN-SUFFIX: 31
-# TOTAL: 90
+# TOTAL: 83
 
 DOMAIN,plex.llon.net
 DOMAIN,emby.nexitally.com
@@ -19,6 +19,7 @@ DOMAIN,embyserver.ga
 DOMAIN,emby.prprcloud.com
 DOMAIN,emby.nyancat.net
 DOMAIN,emby.plusmedia.site
+DOMAIN,emby-sg.plusmedia.site
 DOMAIN,emby-cf.plusmedia.site
 DOMAIN,emby.xeton.dev
 DOMAIN,jellyfin.xeton.dev
@@ -41,14 +42,6 @@ DOMAIN,agasg.odysseyplus.site
 DOMAIN,ru.odysseyplus.site
 DOMAIN,line.emby.men
 DOMAIN,emby.run
-DOMAIN,emby.plusmedia.site
-DOMAIN,emby-sg.plusmedia.site
-DOMAIN,emby-cf.plusmedia.site
-DOMAIN,emby.xeton.dev
-DOMAIN,jellyfin.xeton.dev
-DOMAIN,movie.xeton.dev
-DOMAIN,servers.xeton.dev
-DOMAIN,embyserver.ga
 DOMAIN,jmsooo.com
 DOMAIN,cf.jmsooo.com
 DOMAIN,hk.jmsooo.com
@@ -67,34 +60,34 @@ DOMAIN,play.charontv.com
 DOMAIN,emby.p-p.men
 DOMAIN,emby.aiyowei.ml
 DOMAIN,cc.ccemby.tk
-DOMAIN-SUFFIX,pololine.ml
-DOMAIN-SUFFIX,nvidia.rip
+DOMAIN-SUFFIX,poloemby.xyz
+DOMAIN-SUFFIX,misakaf.org
 DOMAIN-SUFFIX,sfcj.org
 DOMAIN-SUFFIX,uhdnow.com
 DOMAIN-SUFFIX,embyplus.club
 DOMAIN-SUFFIX,404.sb
 DOMAIN-SUFFIX,4545.cf
 DOMAIN-SUFFIX,blueseacdn.com
-DOMAIN-SUFFIX,yunti.online
-DOMAIN-SUFFIX,loseremby.org
+DOMAIN-SUFFIX,emby.ml
 DOMAIN-SUFFIX,plex.direct
 DOMAIN-SUFFIX,texon.fans
 DOMAIN-SUFFIX,ju.dog
 DOMAIN-SUFFIX,123456.al
+DOMAIN-SUFFIX,mius.uk
+DOMAIN-SUFFIX,yunti.online
 DOMAIN-SUFFIX,hongxingyunmovie.vip
-DOMAIN-SUFFIX,misakaf.org
-DOMAIN-SUFFIX,emby.ml
-DOMAIN-SUFFIX,poloemby.xyz
+DOMAIN-SUFFIX,loseremby.org
 DOMAIN-SUFFIX,gfwemby.org
+DOMAIN-SUFFIX,pololine.ml
 DOMAIN-SUFFIX,nebula-emby.com
 DOMAIN-SUFFIX,feverss.cloud
-DOMAIN-SUFFIX,mius.uk
+DOMAIN-SUFFIX,nvidia.rip
 DOMAIN-SUFFIX,media-1.co.uk
 DOMAIN-SUFFIX,sptv.ii00.cc
 DOMAIN-SUFFIX,sgtv.ii00.cc
 DOMAIN-SUFFIX,cn-music.mefun.vip
-DOMAIN-SUFFIX,stream.synn.cc
-DOMAIN-SUFFIX,emby1.69yun69.com
 DOMAIN-SUFFIX,stream.ntrrr.top
+DOMAIN-SUFFIX,emby1.69yun69.com
+DOMAIN-SUFFIX,stream.synn.cc
 DOMAIN-SUFFIX,server2.cn2gias.uk
 DOMAIN-SUFFIX,singularity.deja-vu.beauty

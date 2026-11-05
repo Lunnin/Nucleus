@@ -3,12 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:17:13
-# DOMAIN: 1
-# HOST-SUFFIX: 23
+# UPDATED: 2026-11-05 13:44:16
+# HOST-SUFFIX: 24
 # TOTAL: 24
 
-netflix.com.edgesuite.net
 .fast.com
 .netflix.ca
 .netflix.com
@@ -32,3 +30,4 @@ netflix.com.edgesuite.net
 .netflixdnstest8.com
 .netflixdnstest9.com
 .netflixdnstest10.com
+.netflix.com.edgesuite.net

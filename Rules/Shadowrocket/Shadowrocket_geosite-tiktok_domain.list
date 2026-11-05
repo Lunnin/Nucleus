@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2026-10-09 21:17:34
+# UPDATED: 2026-11-05 13:44:24
 # DOMAIN: 6
-# HOST-SUFFIX: 31
-# TOTAL: 37
+# HOST-SUFFIX: 34
+# TOTAL: 40
 
 .bytedapm.com
 .muscdn.com
@@ -24,9 +24,12 @@
 .tiktokglobalshopv.com
 .tiktokminis.us
 .tiktokrow-cdn.com
+.tiktokshop.com
+.tiktokstaticb.com
 .tiktokv.com
 .tiktokv.eu
 .tiktokv.us
+.tiktokvapp.com
 .tiktokw.eu
 .tiktokw.us
 .ttcdn-us.com
