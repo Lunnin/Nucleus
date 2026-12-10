@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-11-05 13:32:31
-# DOMAIN: 32
+# UPDATED: 2026-12-10 19:10:38
+# DOMAIN: 33
 # DOMAIN-SUFFIX: 33
-# TOTAL: 65
+# TOTAL: 66
 
 payload:
   - github-api.arkoselabs.com
@@ -38,6 +38,7 @@ payload:
   - productionresultssa19.blob.core.windows.net
   - copilot-proxy.githubusercontent.com
   - copilot-workspace.githubnext.com
+  - production-copilot-host-westus.webpubsub.azure.com
   - copilotprodattachments.blob.core.windows.net
   - +.atom.io
   - +.dependabot.com

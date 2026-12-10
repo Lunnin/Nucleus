@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Surge 规则中的 RULE-SET 类型
-# UPDATED: 2026-11-05 13:45:46
-# DOMAIN: 960
+# UPDATED: 2026-12-10 19:38:15
+# DOMAIN: 968
 # DOMAIN-SUFFIX: 12
-# TOTAL: 972
+# TOTAL: 980
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -89,17 +89,16 @@ DOMAIN,admarketing.yahoo.net
 DOMAIN,admobile.top
 DOMAIN,adreq.vivo.com.cn
 DOMAIN,ads-api-o.api.leiniao.com
-DOMAIN,ads-api.tiktok.com
 DOMAIN,ads-api.twitter.com
 DOMAIN,ads-img-al.xhscdn.com
+DOMAIN,ads-img-bak.xhscdn.com
 DOMAIN,ads-img-qc.xhscdn.com
-DOMAIN,ads-jp.tiktok.com
 DOMAIN,ads-marketing-vivofs.vivo.com.cn
 DOMAIN,ads-sdk-api.ranfenghd.com
-DOMAIN,ads-sg.tiktok.com
 DOMAIN,ads-shopping.shouqianba.com
 DOMAIN,ads-video-al.xhscdn.com
 DOMAIN,ads-video-qc.xhscdn.com
+DOMAIN,ads-vp5.xhscdn.com
 DOMAIN,ads.95516.com
 DOMAIN,ads.adfunlink.com
 DOMAIN,ads.auctions.yahoo.com
@@ -117,7 +116,6 @@ DOMAIN,ads.pubmatic.com
 DOMAIN,ads.raidrive.com
 DOMAIN,ads.servebom.com
 DOMAIN,ads.service.kugou.com
-DOMAIN,ads.tiktok.com
 DOMAIN,ads.v3mh.com
 DOMAIN,ads.youtube.com
 DOMAIN,ads.zhinengxiyifang.cn
@@ -154,7 +152,6 @@ DOMAIN,adsmind.gdtimg.com
 DOMAIN,adsmind.ugdtimg.com
 DOMAIN,adsmoloco.com
 DOMAIN,adsp.xunlei.com
-DOMAIN,adspecs.yahoo.com
 DOMAIN,adstat.izuiyou.com
 DOMAIN,adstats.tencentmusic.com
 DOMAIN,adstextview.qq.com
@@ -162,9 +159,7 @@ DOMAIN,adstore-1252524079.file.myqcloud.com
 DOMAIN,adstore-index-1252524079.file.myqcloud.com
 DOMAIN,adstrategy.biz.weibo.com
 DOMAIN,adstudio-assets.scdn.co
-DOMAIN,adstudio.spotify.com
 DOMAIN,adtago.s3.amazonaws.com
-DOMAIN,adtech.yahooinc.com
 DOMAIN,adtrack.quark.cn
 DOMAIN,adtracker.adfunlink.com
 DOMAIN,adtracker.medproad.com
@@ -172,12 +167,6 @@ DOMAIN,adui.tg.meitu.com
 DOMAIN,adv-api.shenshiads.com
 DOMAIN,adv.sec.intl.miui.com
 DOMAIN,adv.sec.miui.com
-DOMAIN,advertising-api-eu.amazon.com
-DOMAIN,advertising-api-fe.amazon.com
-DOMAIN,advertising-api.amazon.com
-DOMAIN,advertising.apple.com
-DOMAIN,advertising.yahoo.com
-DOMAIN,advertising.yandex.ru
 DOMAIN,advice-ads.s3.amazonaws.com
 DOMAIN,adview.cn
 DOMAIN,adx-ad.smart-tv.cn
@@ -193,6 +182,7 @@ DOMAIN,adx-saas.advlion.com
 DOMAIN,adx-strategy-api-cn.statisticslinks.com
 DOMAIN,adx.ads.heytapmobi.com
 DOMAIN,adx.ads.oppomobile.com
+DOMAIN,adx.anythinktech.com
 DOMAIN,adx.appsdk.com.cn
 DOMAIN,adx.sogaha.cn
 DOMAIN,adx.tuia.cn
@@ -211,6 +201,7 @@ DOMAIN,alicoccdncnc-xn.inter.71edge.com
 DOMAIN,alicoccdnct-xn.inter.71edge.com
 DOMAIN,alltbcsp2p.baidu.com
 DOMAIN,alog.umeng.com
+DOMAIN,alogsus.umeng.com
 DOMAIN,alogus.umeng.com
 DOMAIN,als.baidu.com
 DOMAIN,amdcopen.m.taobao.com
@@ -229,6 +220,7 @@ DOMAIN,analytics.tiktok.com
 DOMAIN,analytics.woozooo.com
 DOMAIN,analyticsengine.s3.amazonaws.com
 DOMAIN,analyze.lemurbrowser.com
+DOMAIN,android.bugly.qq.com
 DOMAIN,andrqd.play.aiseet.atianqi.com
 DOMAIN,ap.dongdianqiu.com
 DOMAIN,ap.dongqiudi.com
@@ -265,6 +257,7 @@ DOMAIN,api.touch-moblie.com
 DOMAIN,api.yfanads.com
 DOMAIN,api5-normal-quic-lf.ixigua.com
 DOMAIN,apiyd.my91app.com
+DOMAIN,apmplus.volces.com
 DOMAIN,app-measurement.com
 DOMAIN,appcfg.v.qq.com
 DOMAIN,applog-perf.uc.cn
@@ -294,7 +287,7 @@ DOMAIN,beizi.biz
 DOMAIN,bes-mtj.baidu.com
 DOMAIN,bgg.baidu.com
 DOMAIN,bianxian.com
-DOMAIN,bingads.microsoft.com
+DOMAIN,bid.shanghailingye.cn
 DOMAIN,biz.weibo.com
 DOMAIN,bj-td-menta-01-callback.advlion.com
 DOMAIN,bj.ad.track.66mobi.com
@@ -338,9 +331,13 @@ DOMAIN,click.googleanalytics.com
 DOMAIN,click.liftoff.io
 DOMAIN,click.oneplus.cn
 DOMAIN,click4.chinaliftoff.io
+DOMAIN,client-upload.cn-shanghai.log.aliyuncs.com
 DOMAIN,clog.miguvideo.com
 DOMAIN,cloooud.com
+DOMAIN,cn-api-sec.anythinktech.com
 DOMAIN,cn-api.anythinktech.com
+DOMAIN,cn-da.anythinktech.com
+DOMAIN,cn-tk.anythinktech.com
 DOMAIN,cnlogs.umeng.com
 DOMAIN,cnlogs.umengcloud.com
 DOMAIN,cnzz.com
@@ -355,10 +352,10 @@ DOMAIN,cpc-service-square.aiclk.com
 DOMAIN,cpro.baidustatic.com
 DOMAIN,crash2.zhihu.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
-DOMAIN,csjplatform.com
 DOMAIN,d.applovin.com
 DOMAIN,d.applvn.com
 DOMAIN,da.anythinktech.com
+DOMAIN,da.statisticslinks.com
 DOMAIN,data-sdk-uuid-log.d.meituan.net
 DOMAIN,data.ads.oppomobile.com
 DOMAIN,data.chsmarttv.com
@@ -379,6 +376,7 @@ DOMAIN,downloadxml.changhong.upgrade2.huan.tv
 DOMAIN,dsp-x.jd.com
 DOMAIN,dsp.fcbox.com
 DOMAIN,dsplog-adnet.vivo.com.cn
+DOMAIN,du-app.cn-hangzhou.log.aliyuncs.com
 DOMAIN,dualstack-logs.amap.com
 DOMAIN,dxp.baidu.com
 DOMAIN,dyp2p-ali.douyucdn.cn
@@ -389,6 +387,10 @@ DOMAIN,edge.ads.twitch.tv
 DOMAIN,ef-dongfeng.tanx.com
 DOMAIN,engine.dcad01.com
 DOMAIN,entry.baidu.com
+DOMAIN,errlog.umeng.com
+DOMAIN,errlogos.umeng.com
+DOMAIN,errnewlog.umeng.com
+DOMAIN,errnewlogos.umeng.com
 DOMAIN,et-eus.w.inmobi.com
 DOMAIN,event.tradplusad.com
 DOMAIN,events-drcn.op.dbankcloud.cn
@@ -401,6 +403,7 @@ DOMAIN,feed-image.baidu.com
 DOMAIN,file.daihuo.qq.com
 DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,flurry.com
+DOMAIN,fp-it.fengkongcloud.com
 DOMAIN,frontend-perf-service.e.kuaishou.com
 DOMAIN,fxgate.baidu.com
 DOMAIN,g-adnet.hiaiabc.com
@@ -515,6 +518,7 @@ DOMAIN,kwpush.kuwo.cn
 DOMAIN,l6.fancyapi.com
 DOMAIN,launcher.smart-tv.cn
 DOMAIN,launcherimg.smart-tv.cn
+DOMAIN,lf-event-manager.oceanengine.com
 DOMAIN,lf3-ad-union-sdk.pglstatp-toutiao.com
 DOMAIN,lf6-ad-union-sdk.pglstatp-toutiao.com
 DOMAIN,lftxali.fancyapi.com
@@ -533,6 +537,7 @@ DOMAIN,log-api-mn.huxiu.com
 DOMAIN,log-api.huxiu.com
 DOMAIN,log-api.pangolin-sdk-toutiao-b.com
 DOMAIN,log-api.pangolin-sdk-toutiao.com
+DOMAIN,log-auth.zztfly.com
 DOMAIN,log-report.com
 DOMAIN,log-sdk.gifshow.com
 DOMAIN,log-sdk.ksapisrv.com
@@ -660,7 +665,6 @@ DOMAIN,p2pupdate.gamedl.qq.com
 DOMAIN,p2pupgrade.gamedl.qq.com
 DOMAIN,p3-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p3-lm.adkwai.com
-DOMAIN,p3-tt.byteimg.com
 DOMAIN,p4-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p5-be-pack-sign.pglstatp-toutiao.com
 DOMAIN,p6-be-pack-sign.pglstatp-toutiao.com
@@ -772,6 +776,8 @@ DOMAIN,service.changhong.upgrade2.huan.tv
 DOMAIN,service.vmos.cn
 DOMAIN,sf16-static.i18n-pglstatp.com
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
+DOMAIN,shihuo-new.log.shihuocdn.cn
+DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com
 DOMAIN,sigmob.com
 DOMAIN,skdisplay.jd.com
@@ -783,6 +789,7 @@ DOMAIN,smetrics.samsung.com
 DOMAIN,sms.ads.oppomobile.com
 DOMAIN,sngmta.qq.com
 DOMAIN,snowflake.qq.com
+DOMAIN,ssapi.anythinktech.com
 DOMAIN,ssp.cloooud.com
 DOMAIN,staging-notify.sec.miui.com
 DOMAIN,stat.dongqiudi.com
@@ -828,6 +835,7 @@ DOMAIN,test.e.ad.xiaomi.com
 DOMAIN,tj.b.qq.com
 DOMAIN,tj.video.qq.com
 DOMAIN,tk.anythinktech.com
+DOMAIN,tk.statisticslinks.com
 DOMAIN,tmead.y.qq.com
 DOMAIN,tmeadcomm.y.qq.com
 DOMAIN,tmfmazu-wangka.m.qq.com
@@ -845,6 +853,7 @@ DOMAIN,tnc3-alisc1.toutiaoapi.com
 DOMAIN,tnc3-bjlgy.bytedance.com
 DOMAIN,tnc3-bjlgy.snssdk.com
 DOMAIN,tnc3-bjlgy.toutiaoapi.com
+DOMAIN,tobapplog.ctobsnssdk.com
 DOMAIN,toblog.ctobsnssdk.com
 DOMAIN,tpa-hcdn.iqiyi.com
 DOMAIN,tpc.googlesyndication-cn.com
@@ -886,9 +895,8 @@ DOMAIN,umengjmacs.m.taobao.com
 DOMAIN,umini.shujupie.com
 DOMAIN,union-mlog.bigda.com
 DOMAIN,union-record.oss-cn-zhangjiakou.aliyuncs.com
-DOMAIN,union.baidu.cn
-DOMAIN,union.baidu.com
 DOMAIN,unityads.unity3d.com
+DOMAIN,upc.zztfly.com
 DOMAIN,update.avlyun.sec.miui.com
 DOMAIN,update.lejiao.tv
 DOMAIN,update0.aiclk.com

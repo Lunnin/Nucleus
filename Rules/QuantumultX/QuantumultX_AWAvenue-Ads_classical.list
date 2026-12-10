@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-11-05 13:40:54
-# HOST: 960
+# UPDATED: 2026-12-10 19:28:50
+# HOST: 968
 # HOST-SUFFIX: 12
-# TOTAL: 972
+# TOTAL: 980
 
 HOST,1500020991.vodplayer.wxamedia.com,REJECT
 HOST,1500022744.vodplayer.wxamedia.com,REJECT
@@ -89,17 +89,16 @@ HOST,admarketing.yahoo.net,REJECT
 HOST,admobile.top,REJECT
 HOST,adreq.vivo.com.cn,REJECT
 HOST,ads-api-o.api.leiniao.com,REJECT
-HOST,ads-api.tiktok.com,REJECT
 HOST,ads-api.twitter.com,REJECT
 HOST,ads-img-al.xhscdn.com,REJECT
+HOST,ads-img-bak.xhscdn.com,REJECT
 HOST,ads-img-qc.xhscdn.com,REJECT
-HOST,ads-jp.tiktok.com,REJECT
 HOST,ads-marketing-vivofs.vivo.com.cn,REJECT
 HOST,ads-sdk-api.ranfenghd.com,REJECT
-HOST,ads-sg.tiktok.com,REJECT
 HOST,ads-shopping.shouqianba.com,REJECT
 HOST,ads-video-al.xhscdn.com,REJECT
 HOST,ads-video-qc.xhscdn.com,REJECT
+HOST,ads-vp5.xhscdn.com,REJECT
 HOST,ads.95516.com,REJECT
 HOST,ads.adfunlink.com,REJECT
 HOST,ads.auctions.yahoo.com,REJECT
@@ -117,7 +116,6 @@ HOST,ads.pubmatic.com,REJECT
 HOST,ads.raidrive.com,REJECT
 HOST,ads.servebom.com,REJECT
 HOST,ads.service.kugou.com,REJECT
-HOST,ads.tiktok.com,REJECT
 HOST,ads.v3mh.com,REJECT
 HOST,ads.youtube.com,REJECT
 HOST,ads.zhinengxiyifang.cn,REJECT
@@ -154,7 +152,6 @@ HOST,adsmind.gdtimg.com,REJECT
 HOST,adsmind.ugdtimg.com,REJECT
 HOST,adsmoloco.com,REJECT
 HOST,adsp.xunlei.com,REJECT
-HOST,adspecs.yahoo.com,REJECT
 HOST,adstat.izuiyou.com,REJECT
 HOST,adstats.tencentmusic.com,REJECT
 HOST,adstextview.qq.com,REJECT
@@ -162,9 +159,7 @@ HOST,adstore-1252524079.file.myqcloud.com,REJECT
 HOST,adstore-index-1252524079.file.myqcloud.com,REJECT
 HOST,adstrategy.biz.weibo.com,REJECT
 HOST,adstudio-assets.scdn.co,REJECT
-HOST,adstudio.spotify.com,REJECT
 HOST,adtago.s3.amazonaws.com,REJECT
-HOST,adtech.yahooinc.com,REJECT
 HOST,adtrack.quark.cn,REJECT
 HOST,adtracker.adfunlink.com,REJECT
 HOST,adtracker.medproad.com,REJECT
@@ -172,12 +167,6 @@ HOST,adui.tg.meitu.com,REJECT
 HOST,adv-api.shenshiads.com,REJECT
 HOST,adv.sec.intl.miui.com,REJECT
 HOST,adv.sec.miui.com,REJECT
-HOST,advertising-api-eu.amazon.com,REJECT
-HOST,advertising-api-fe.amazon.com,REJECT
-HOST,advertising-api.amazon.com,REJECT
-HOST,advertising.apple.com,REJECT
-HOST,advertising.yahoo.com,REJECT
-HOST,advertising.yandex.ru,REJECT
 HOST,advice-ads.s3.amazonaws.com,REJECT
 HOST,adview.cn,REJECT
 HOST,adx-ad.smart-tv.cn,REJECT
@@ -193,6 +182,7 @@ HOST,adx-saas.advlion.com,REJECT
 HOST,adx-strategy-api-cn.statisticslinks.com,REJECT
 HOST,adx.ads.heytapmobi.com,REJECT
 HOST,adx.ads.oppomobile.com,REJECT
+HOST,adx.anythinktech.com,REJECT
 HOST,adx.appsdk.com.cn,REJECT
 HOST,adx.sogaha.cn,REJECT
 HOST,adx.tuia.cn,REJECT
@@ -211,6 +201,7 @@ HOST,alicoccdncnc-xn.inter.71edge.com,REJECT
 HOST,alicoccdnct-xn.inter.71edge.com,REJECT
 HOST,alltbcsp2p.baidu.com,REJECT
 HOST,alog.umeng.com,REJECT
+HOST,alogsus.umeng.com,REJECT
 HOST,alogus.umeng.com,REJECT
 HOST,als.baidu.com,REJECT
 HOST,amdcopen.m.taobao.com,REJECT
@@ -229,6 +220,7 @@ HOST,analytics.tiktok.com,REJECT
 HOST,analytics.woozooo.com,REJECT
 HOST,analyticsengine.s3.amazonaws.com,REJECT
 HOST,analyze.lemurbrowser.com,REJECT
+HOST,android.bugly.qq.com,REJECT
 HOST,andrqd.play.aiseet.atianqi.com,REJECT
 HOST,ap.dongdianqiu.com,REJECT
 HOST,ap.dongqiudi.com,REJECT
@@ -265,6 +257,7 @@ HOST,api.touch-moblie.com,REJECT
 HOST,api.yfanads.com,REJECT
 HOST,api5-normal-quic-lf.ixigua.com,REJECT
 HOST,apiyd.my91app.com,REJECT
+HOST,apmplus.volces.com,REJECT
 HOST,app-measurement.com,REJECT
 HOST,appcfg.v.qq.com,REJECT
 HOST,applog-perf.uc.cn,REJECT
@@ -294,7 +287,7 @@ HOST,beizi.biz,REJECT
 HOST,bes-mtj.baidu.com,REJECT
 HOST,bgg.baidu.com,REJECT
 HOST,bianxian.com,REJECT
-HOST,bingads.microsoft.com,REJECT
+HOST,bid.shanghailingye.cn,REJECT
 HOST,biz.weibo.com,REJECT
 HOST,bj-td-menta-01-callback.advlion.com,REJECT
 HOST,bj.ad.track.66mobi.com,REJECT
@@ -338,9 +331,13 @@ HOST,click.googleanalytics.com,REJECT
 HOST,click.liftoff.io,REJECT
 HOST,click.oneplus.cn,REJECT
 HOST,click4.chinaliftoff.io,REJECT
+HOST,client-upload.cn-shanghai.log.aliyuncs.com,REJECT
 HOST,clog.miguvideo.com,REJECT
 HOST,cloooud.com,REJECT
+HOST,cn-api-sec.anythinktech.com,REJECT
 HOST,cn-api.anythinktech.com,REJECT
+HOST,cn-da.anythinktech.com,REJECT
+HOST,cn-tk.anythinktech.com,REJECT
 HOST,cnlogs.umeng.com,REJECT
 HOST,cnlogs.umengcloud.com,REJECT
 HOST,cnzz.com,REJECT
@@ -355,10 +352,10 @@ HOST,cpc-service-square.aiclk.com,REJECT
 HOST,cpro.baidustatic.com,REJECT
 HOST,crash2.zhihu.com,REJECT
 HOST,crashlyticsreports-pa.googleapis.com,REJECT
-HOST,csjplatform.com,REJECT
 HOST,d.applovin.com,REJECT
 HOST,d.applvn.com,REJECT
 HOST,da.anythinktech.com,REJECT
+HOST,da.statisticslinks.com,REJECT
 HOST,data-sdk-uuid-log.d.meituan.net,REJECT
 HOST,data.ads.oppomobile.com,REJECT
 HOST,data.chsmarttv.com,REJECT
@@ -379,6 +376,7 @@ HOST,downloadxml.changhong.upgrade2.huan.tv,REJECT
 HOST,dsp-x.jd.com,REJECT
 HOST,dsp.fcbox.com,REJECT
 HOST,dsplog-adnet.vivo.com.cn,REJECT
+HOST,du-app.cn-hangzhou.log.aliyuncs.com,REJECT
 HOST,dualstack-logs.amap.com,REJECT
 HOST,dxp.baidu.com,REJECT
 HOST,dyp2p-ali.douyucdn.cn,REJECT
@@ -389,6 +387,10 @@ HOST,edge.ads.twitch.tv,REJECT
 HOST,ef-dongfeng.tanx.com,REJECT
 HOST,engine.dcad01.com,REJECT
 HOST,entry.baidu.com,REJECT
+HOST,errlog.umeng.com,REJECT
+HOST,errlogos.umeng.com,REJECT
+HOST,errnewlog.umeng.com,REJECT
+HOST,errnewlogos.umeng.com,REJECT
 HOST,et-eus.w.inmobi.com,REJECT
 HOST,event.tradplusad.com,REJECT
 HOST,events-drcn.op.dbankcloud.cn,REJECT
@@ -401,6 +403,7 @@ HOST,feed-image.baidu.com,REJECT
 HOST,file.daihuo.qq.com,REJECT
 HOST,firebaselogging-pa.googleapis.com,REJECT
 HOST,flurry.com,REJECT
+HOST,fp-it.fengkongcloud.com,REJECT
 HOST,frontend-perf-service.e.kuaishou.com,REJECT
 HOST,fxgate.baidu.com,REJECT
 HOST,g-adnet.hiaiabc.com,REJECT
@@ -515,6 +518,7 @@ HOST,kwpush.kuwo.cn,REJECT
 HOST,l6.fancyapi.com,REJECT
 HOST,launcher.smart-tv.cn,REJECT
 HOST,launcherimg.smart-tv.cn,REJECT
+HOST,lf-event-manager.oceanengine.com,REJECT
 HOST,lf3-ad-union-sdk.pglstatp-toutiao.com,REJECT
 HOST,lf6-ad-union-sdk.pglstatp-toutiao.com,REJECT
 HOST,lftxali.fancyapi.com,REJECT
@@ -533,6 +537,7 @@ HOST,log-api-mn.huxiu.com,REJECT
 HOST,log-api.huxiu.com,REJECT
 HOST,log-api.pangolin-sdk-toutiao-b.com,REJECT
 HOST,log-api.pangolin-sdk-toutiao.com,REJECT
+HOST,log-auth.zztfly.com,REJECT
 HOST,log-report.com,REJECT
 HOST,log-sdk.gifshow.com,REJECT
 HOST,log-sdk.ksapisrv.com,REJECT
@@ -660,7 +665,6 @@ HOST,p2pupdate.gamedl.qq.com,REJECT
 HOST,p2pupgrade.gamedl.qq.com,REJECT
 HOST,p3-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST,p3-lm.adkwai.com,REJECT
-HOST,p3-tt.byteimg.com,REJECT
 HOST,p4-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST,p5-be-pack-sign.pglstatp-toutiao.com,REJECT
 HOST,p6-be-pack-sign.pglstatp-toutiao.com,REJECT
@@ -772,6 +776,8 @@ HOST,service.changhong.upgrade2.huan.tv,REJECT
 HOST,service.vmos.cn,REJECT
 HOST,sf16-static.i18n-pglstatp.com,REJECT
 HOST,sf3-fe-tos.pglstatp-toutiao.com,REJECT
+HOST,shihuo-new.log.shihuocdn.cn,REJECT
+HOST,shihuo.log.shihuocdn.cn,REJECT
 HOST,shouji.sogou.com,REJECT
 HOST,sigmob.com,REJECT
 HOST,skdisplay.jd.com,REJECT
@@ -783,6 +789,7 @@ HOST,smetrics.samsung.com,REJECT
 HOST,sms.ads.oppomobile.com,REJECT
 HOST,sngmta.qq.com,REJECT
 HOST,snowflake.qq.com,REJECT
+HOST,ssapi.anythinktech.com,REJECT
 HOST,ssp.cloooud.com,REJECT
 HOST,staging-notify.sec.miui.com,REJECT
 HOST,stat.dongqiudi.com,REJECT
@@ -828,6 +835,7 @@ HOST,test.e.ad.xiaomi.com,REJECT
 HOST,tj.b.qq.com,REJECT
 HOST,tj.video.qq.com,REJECT
 HOST,tk.anythinktech.com,REJECT
+HOST,tk.statisticslinks.com,REJECT
 HOST,tmead.y.qq.com,REJECT
 HOST,tmeadcomm.y.qq.com,REJECT
 HOST,tmfmazu-wangka.m.qq.com,REJECT
@@ -845,6 +853,7 @@ HOST,tnc3-alisc1.toutiaoapi.com,REJECT
 HOST,tnc3-bjlgy.bytedance.com,REJECT
 HOST,tnc3-bjlgy.snssdk.com,REJECT
 HOST,tnc3-bjlgy.toutiaoapi.com,REJECT
+HOST,tobapplog.ctobsnssdk.com,REJECT
 HOST,toblog.ctobsnssdk.com,REJECT
 HOST,tpa-hcdn.iqiyi.com,REJECT
 HOST,tpc.googlesyndication-cn.com,REJECT
@@ -886,9 +895,8 @@ HOST,umengjmacs.m.taobao.com,REJECT
 HOST,umini.shujupie.com,REJECT
 HOST,union-mlog.bigda.com,REJECT
 HOST,union-record.oss-cn-zhangjiakou.aliyuncs.com,REJECT
-HOST,union.baidu.cn,REJECT
-HOST,union.baidu.com,REJECT
 HOST,unityads.unity3d.com,REJECT
+HOST,upc.zztfly.com,REJECT
 HOST,update.avlyun.sec.miui.com,REJECT
 HOST,update.lejiao.tv,REJECT
 HOST,update0.aiclk.com,REJECT

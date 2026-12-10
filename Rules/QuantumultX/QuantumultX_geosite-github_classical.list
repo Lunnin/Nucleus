@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2026-11-05 13:41:28
-# HOST: 32
+# UPDATED: 2026-12-10 19:30:33
+# HOST: 33
 # HOST-SUFFIX: 33
-# TOTAL: 65
+# TOTAL: 66
 
 HOST,github-api.arkoselabs.com,PROXY
 HOST,github-cloud.s3.amazonaws.com,PROXY
@@ -37,6 +37,7 @@ HOST,productionresultssa18.blob.core.windows.net,PROXY
 HOST,productionresultssa19.blob.core.windows.net,PROXY
 HOST,copilot-proxy.githubusercontent.com,PROXY
 HOST,copilot-workspace.githubnext.com,PROXY
+HOST,production-copilot-host-westus.webpubsub.azure.com,PROXY
 HOST,copilotprodattachments.blob.core.windows.net,PROXY
 HOST-SUFFIX,atom.io,PROXY
 HOST-SUFFIX,dependabot.com,PROXY

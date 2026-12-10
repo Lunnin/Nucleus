@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型，添加 no-resolve 参数
-# UPDATED: 2026-11-05 13:41:20
+# UPDATED: 2026-12-10 19:30:13
 # TOTAL: 0
 
 IP-CIDR,31.13.24.0/21,PROXY,no-resolve
@@ -90,18 +90,17 @@ IP6-CIDR,2620:0:1c00::/40,PROXY,no-resolve
 IP6-CIDR,2620:10d:c090::/44,PROXY,no-resolve
 IP6-CIDR,2a03:2880::/32,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff00::/48,PROXY,no-resolve
-IP6-CIDR,2a03:2887:ff03::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff04::/46,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff09::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff0a::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff1b::/48,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff1d::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff1e::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff20::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff22::/47,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff27::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff28::/46,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff2e::/47,PROXY,no-resolve
-IP6-CIDR,2a03:2887:ff30::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff33::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff37::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff38::/46,PROXY,no-resolve
@@ -111,15 +110,16 @@ IP6-CIDR,2a03:2887:ff44::/47,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff48::/46,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff4d::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff4e::/47,PROXY,no-resolve
-IP6-CIDR,2a03:2887:ff50::/45,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff51::/48,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff52::/47,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff54::/46,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff58::/47,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff5a::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff5f::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff60::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff62::/47,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff64::/46,PROXY,no-resolve
-IP6-CIDR,2a03:2887:ff68::/47,PROXY,no-resolve
-IP6-CIDR,2a03:2887:ff6a::/48,PROXY,no-resolve
+IP6-CIDR,2a03:2887:ff68::/46,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff6c::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff6f::/48,PROXY,no-resolve
 IP6-CIDR,2a03:2887:ff70::/46,PROXY,no-resolve

@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Loon 规则中的 Domain 类型
-# UPDATED: 2026-11-05 13:39:12
-# DOMAIN: 960
+# UPDATED: 2026-12-10 19:25:43
+# DOMAIN: 968
 # HOST-SUFFIX: 12
-# TOTAL: 972
+# TOTAL: 980
 
 1500020991.vodplayer.wxamedia.com
 1500022744.vodplayer.wxamedia.com
@@ -89,17 +89,16 @@ admarketing.yahoo.net
 admobile.top
 adreq.vivo.com.cn
 ads-api-o.api.leiniao.com
-ads-api.tiktok.com
 ads-api.twitter.com
 ads-img-al.xhscdn.com
+ads-img-bak.xhscdn.com
 ads-img-qc.xhscdn.com
-ads-jp.tiktok.com
 ads-marketing-vivofs.vivo.com.cn
 ads-sdk-api.ranfenghd.com
-ads-sg.tiktok.com
 ads-shopping.shouqianba.com
 ads-video-al.xhscdn.com
 ads-video-qc.xhscdn.com
+ads-vp5.xhscdn.com
 ads.95516.com
 ads.adfunlink.com
 ads.auctions.yahoo.com
@@ -117,7 +116,6 @@ ads.pubmatic.com
 ads.raidrive.com
 ads.servebom.com
 ads.service.kugou.com
-ads.tiktok.com
 ads.v3mh.com
 ads.youtube.com
 ads.zhinengxiyifang.cn
@@ -154,7 +152,6 @@ adsmind.gdtimg.com
 adsmind.ugdtimg.com
 adsmoloco.com
 adsp.xunlei.com
-adspecs.yahoo.com
 adstat.izuiyou.com
 adstats.tencentmusic.com
 adstextview.qq.com
@@ -162,9 +159,7 @@ adstore-1252524079.file.myqcloud.com
 adstore-index-1252524079.file.myqcloud.com
 adstrategy.biz.weibo.com
 adstudio-assets.scdn.co
-adstudio.spotify.com
 adtago.s3.amazonaws.com
-adtech.yahooinc.com
 adtrack.quark.cn
 adtracker.adfunlink.com
 adtracker.medproad.com
@@ -172,12 +167,6 @@ adui.tg.meitu.com
 adv-api.shenshiads.com
 adv.sec.intl.miui.com
 adv.sec.miui.com
-advertising-api-eu.amazon.com
-advertising-api-fe.amazon.com
-advertising-api.amazon.com
-advertising.apple.com
-advertising.yahoo.com
-advertising.yandex.ru
 advice-ads.s3.amazonaws.com
 adview.cn
 adx-ad.smart-tv.cn
@@ -193,6 +182,7 @@ adx-saas.advlion.com
 adx-strategy-api-cn.statisticslinks.com
 adx.ads.heytapmobi.com
 adx.ads.oppomobile.com
+adx.anythinktech.com
 adx.appsdk.com.cn
 adx.sogaha.cn
 adx.tuia.cn
@@ -211,6 +201,7 @@ alicoccdncnc-xn.inter.71edge.com
 alicoccdnct-xn.inter.71edge.com
 alltbcsp2p.baidu.com
 alog.umeng.com
+alogsus.umeng.com
 alogus.umeng.com
 als.baidu.com
 amdcopen.m.taobao.com
@@ -229,6 +220,7 @@ analytics.tiktok.com
 analytics.woozooo.com
 analyticsengine.s3.amazonaws.com
 analyze.lemurbrowser.com
+android.bugly.qq.com
 andrqd.play.aiseet.atianqi.com
 ap.dongdianqiu.com
 ap.dongqiudi.com
@@ -265,6 +257,7 @@ api.touch-moblie.com
 api.yfanads.com
 api5-normal-quic-lf.ixigua.com
 apiyd.my91app.com
+apmplus.volces.com
 app-measurement.com
 appcfg.v.qq.com
 applog-perf.uc.cn
@@ -294,7 +287,7 @@ beizi.biz
 bes-mtj.baidu.com
 bgg.baidu.com
 bianxian.com
-bingads.microsoft.com
+bid.shanghailingye.cn
 biz.weibo.com
 bj-td-menta-01-callback.advlion.com
 bj.ad.track.66mobi.com
@@ -338,9 +331,13 @@ click.googleanalytics.com
 click.liftoff.io
 click.oneplus.cn
 click4.chinaliftoff.io
+client-upload.cn-shanghai.log.aliyuncs.com
 clog.miguvideo.com
 cloooud.com
+cn-api-sec.anythinktech.com
 cn-api.anythinktech.com
+cn-da.anythinktech.com
+cn-tk.anythinktech.com
 cnlogs.umeng.com
 cnlogs.umengcloud.com
 cnzz.com
@@ -355,10 +352,10 @@ cpc-service-square.aiclk.com
 cpro.baidustatic.com
 crash2.zhihu.com
 crashlyticsreports-pa.googleapis.com
-csjplatform.com
 d.applovin.com
 d.applvn.com
 da.anythinktech.com
+da.statisticslinks.com
 data-sdk-uuid-log.d.meituan.net
 data.ads.oppomobile.com
 data.chsmarttv.com
@@ -379,6 +376,7 @@ downloadxml.changhong.upgrade2.huan.tv
 dsp-x.jd.com
 dsp.fcbox.com
 dsplog-adnet.vivo.com.cn
+du-app.cn-hangzhou.log.aliyuncs.com
 dualstack-logs.amap.com
 dxp.baidu.com
 dyp2p-ali.douyucdn.cn
@@ -389,6 +387,10 @@ edge.ads.twitch.tv
 ef-dongfeng.tanx.com
 engine.dcad01.com
 entry.baidu.com
+errlog.umeng.com
+errlogos.umeng.com
+errnewlog.umeng.com
+errnewlogos.umeng.com
 et-eus.w.inmobi.com
 event.tradplusad.com
 events-drcn.op.dbankcloud.cn
@@ -401,6 +403,7 @@ feed-image.baidu.com
 file.daihuo.qq.com
 firebaselogging-pa.googleapis.com
 flurry.com
+fp-it.fengkongcloud.com
 frontend-perf-service.e.kuaishou.com
 fxgate.baidu.com
 g-adnet.hiaiabc.com
@@ -515,6 +518,7 @@ kwpush.kuwo.cn
 l6.fancyapi.com
 launcher.smart-tv.cn
 launcherimg.smart-tv.cn
+lf-event-manager.oceanengine.com
 lf3-ad-union-sdk.pglstatp-toutiao.com
 lf6-ad-union-sdk.pglstatp-toutiao.com
 lftxali.fancyapi.com
@@ -533,6 +537,7 @@ log-api-mn.huxiu.com
 log-api.huxiu.com
 log-api.pangolin-sdk-toutiao-b.com
 log-api.pangolin-sdk-toutiao.com
+log-auth.zztfly.com
 log-report.com
 log-sdk.gifshow.com
 log-sdk.ksapisrv.com
@@ -660,7 +665,6 @@ p2pupdate.gamedl.qq.com
 p2pupgrade.gamedl.qq.com
 p3-be-pack-sign.pglstatp-toutiao.com
 p3-lm.adkwai.com
-p3-tt.byteimg.com
 p4-be-pack-sign.pglstatp-toutiao.com
 p5-be-pack-sign.pglstatp-toutiao.com
 p6-be-pack-sign.pglstatp-toutiao.com
@@ -772,6 +776,8 @@ service.changhong.upgrade2.huan.tv
 service.vmos.cn
 sf16-static.i18n-pglstatp.com
 sf3-fe-tos.pglstatp-toutiao.com
+shihuo-new.log.shihuocdn.cn
+shihuo.log.shihuocdn.cn
 shouji.sogou.com
 sigmob.com
 skdisplay.jd.com
@@ -783,6 +789,7 @@ smetrics.samsung.com
 sms.ads.oppomobile.com
 sngmta.qq.com
 snowflake.qq.com
+ssapi.anythinktech.com
 ssp.cloooud.com
 staging-notify.sec.miui.com
 stat.dongqiudi.com
@@ -828,6 +835,7 @@ test.e.ad.xiaomi.com
 tj.b.qq.com
 tj.video.qq.com
 tk.anythinktech.com
+tk.statisticslinks.com
 tmead.y.qq.com
 tmeadcomm.y.qq.com
 tmfmazu-wangka.m.qq.com
@@ -845,6 +853,7 @@ tnc3-alisc1.toutiaoapi.com
 tnc3-bjlgy.bytedance.com
 tnc3-bjlgy.snssdk.com
 tnc3-bjlgy.toutiaoapi.com
+tobapplog.ctobsnssdk.com
 toblog.ctobsnssdk.com
 tpa-hcdn.iqiyi.com
 tpc.googlesyndication-cn.com
@@ -886,9 +895,8 @@ umengjmacs.m.taobao.com
 umini.shujupie.com
 union-mlog.bigda.com
 union-record.oss-cn-zhangjiakou.aliyuncs.com
-union.baidu.cn
-union.baidu.com
 unityads.unity3d.com
+upc.zztfly.com
 update.avlyun.sec.miui.com
 update.lejiao.tv
 update0.aiclk.com
