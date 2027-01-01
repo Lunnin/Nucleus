@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2027-01-01 14:49:59
+# UPDATED: 2027-01-01 22:58:58
 # HOST: 108653
 # TOTAL: 108653
 # PLATFORM: universal
@@ -108618,46 +108618,46 @@ HOST,zzzyy.com,DIRECT
 HOST,zzzyyy.com,DIRECT
 HOST,zzzzaaaa.com,DIRECT
 HOST,zzzzzz.me,DIRECT
-HOST,account-cn.alibabacloud.com:@cn,DIRECT
-HOST,ads3-normal-hl.zijieapi.com:@ads,DIRECT
-HOST,ads3-normal.zijieapi.com:@ads,DIRECT
-HOST,ads5-normal-hl.zijieapi.com:@ads,DIRECT
-HOST,ads5-normal.zijieapi.com:@ads,DIRECT
-HOST,api.alibabacloud.com:@cn,DIRECT
+HOST,account-cn.alibabacloud.com,DIRECT
+HOST,ads3-normal-hl.zijieapi.com,DIRECT
+HOST,ads3-normal.zijieapi.com,DIRECT
+HOST,ads5-normal-hl.zijieapi.com,DIRECT
+HOST,ads5-normal.zijieapi.com,DIRECT
+HOST,api.alibabacloud.com,DIRECT
 HOST,api.blipsandchitz.me,DIRECT
-HOST,apilog-web.acfun.cn:@ads,@telemetry,DIRECT
-HOST,cn.alibabacloud.com:@cn,DIRECT
+HOST,apilog-web.acfun.cn,DIRECT
+HOST,cn.alibabacloud.com,DIRECT
 HOST,end-api.shallow.ink,DIRECT
 HOST,end.shallow.ink,DIRECT
-HOST,izattime.qcomgeo2.com:@cn,DIRECT
-HOST,log-sdk.gifshow.com:@ads,@telemetry,DIRECT
-HOST,log3-applog-hl.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,log3-applog.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,log5-applog-hl.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,log5-applog.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,ntp.aliyun.com:@cn,DIRECT
-HOST,ntp.tencent.com:@cn,DIRECT
-HOST,ntp1.aliyun.com:@cn,DIRECT
-HOST,ntp1.tencent.com:@cn,DIRECT
-HOST,ntp2.aliyun.com:@cn,DIRECT
-HOST,ntp2.tencent.com:@cn,DIRECT
-HOST,ntp3.aliyun.com:@cn,DIRECT
-HOST,ntp3.tencent.com:@cn,DIRECT
-HOST,ntp4.aliyun.com:@cn,DIRECT
-HOST,ntp4.tencent.com:@cn,DIRECT
-HOST,ntp5.aliyun.com:@cn,DIRECT
-HOST,ntp5.tencent.com:@cn,DIRECT
-HOST,ntp6.aliyun.com:@cn,DIRECT
-HOST,ntp7.aliyun.com:@cn,DIRECT
-HOST,p3-ad-sign.byteimg.com:@ads,DIRECT
-HOST,p6-ad-sign.byteimg.com:@ads,DIRECT
-HOST,p9-ad-sign.byteimg.com:@ads,DIRECT
-HOST,rtlog3-applog-hl.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,rtlog3-applog.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,rtlog5-applog-hl.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,rtlog5-applog.fqnovel.com:@ads,@telemetry,DIRECT
-HOST,status.alibabacloud.com:@cn,DIRECT
-HOST,time.izatcloud.net:@cn,DIRECT
-HOST,time.xtracloud.net:@cn,DIRECT
-HOST,wlog.kuaishou.com:@ads,@telemetry,DIRECT
-HOST,xtratime.qcomgeo2.com:@cn,DIRECT
+HOST,izattime.qcomgeo2.com,DIRECT
+HOST,log-sdk.gifshow.com,DIRECT
+HOST,log3-applog-hl.fqnovel.com,DIRECT
+HOST,log3-applog.fqnovel.com,DIRECT
+HOST,log5-applog-hl.fqnovel.com,DIRECT
+HOST,log5-applog.fqnovel.com,DIRECT
+HOST,ntp.aliyun.com,DIRECT
+HOST,ntp.tencent.com,DIRECT
+HOST,ntp1.aliyun.com,DIRECT
+HOST,ntp1.tencent.com,DIRECT
+HOST,ntp2.aliyun.com,DIRECT
+HOST,ntp2.tencent.com,DIRECT
+HOST,ntp3.aliyun.com,DIRECT
+HOST,ntp3.tencent.com,DIRECT
+HOST,ntp4.aliyun.com,DIRECT
+HOST,ntp4.tencent.com,DIRECT
+HOST,ntp5.aliyun.com,DIRECT
+HOST,ntp5.tencent.com,DIRECT
+HOST,ntp6.aliyun.com,DIRECT
+HOST,ntp7.aliyun.com,DIRECT
+HOST,p3-ad-sign.byteimg.com,DIRECT
+HOST,p6-ad-sign.byteimg.com,DIRECT
+HOST,p9-ad-sign.byteimg.com,DIRECT
+HOST,rtlog3-applog-hl.fqnovel.com,DIRECT
+HOST,rtlog3-applog.fqnovel.com,DIRECT
+HOST,rtlog5-applog-hl.fqnovel.com,DIRECT
+HOST,rtlog5-applog.fqnovel.com,DIRECT
+HOST,status.alibabacloud.com,DIRECT
+HOST,time.izatcloud.net,DIRECT
+HOST,time.xtracloud.net,DIRECT
+HOST,wlog.kuaishou.com,DIRECT
+HOST,xtratime.qcomgeo2.com,DIRECT

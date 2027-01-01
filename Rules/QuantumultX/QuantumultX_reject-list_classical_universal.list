@@ -3,9 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型
-# UPDATED: 2027-01-01 14:48:49
+# UPDATED: 2027-01-01 22:57:51
 # HOST: 222902
-# TOTAL: 222902
+# HOST-KEYWORD: 4
+# TOTAL: 222906
 # PLATFORM: universal
 
 HOST,0.avmarket.rs,REJECT

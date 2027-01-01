@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 RULE-SET 类型，添加 no-resolve 参数
-# UPDATED: 2027-01-01 14:44:05
+# UPDATED: 2027-01-01 23:01:51
 # DOMAIN: 155
 # DOMAIN-SUFFIX: 366
 # DOMAIN-KEYWORD: 5
@@ -58,7 +58,7 @@ DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,modelcontextprotocol.org
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
-IP-ASN,399358
+IP-ASN,399358,no-resolve
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -409,7 +409,7 @@ IP-CIDR,199.47.142.0/23,no-resolve
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
-IP-ASN,401518
+IP-ASN,401518,no-resolve
 DOMAIN,cdn.workos.com
 DOMAIN,client-api.arkoselabs.com
 DOMAIN,forwarder.workos.com

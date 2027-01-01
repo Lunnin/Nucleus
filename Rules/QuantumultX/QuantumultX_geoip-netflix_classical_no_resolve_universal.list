@@ -3,8 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Quantumult X 规则中的 Classical 类型，添加 no-resolve 参数
-# UPDATED: 2027-01-01 14:49:07
-# TOTAL: 0
+# UPDATED: 2027-01-01 22:58:09
+# IP-CIDR: 36
+# IP6-CIDR: 86
+# TOTAL: 122
 # PLATFORM: universal
 
 IP-CIDR,9.187.0.0/16,PROXY,no-resolve

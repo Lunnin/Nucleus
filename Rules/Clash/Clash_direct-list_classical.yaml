@@ -3,10 +3,9 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2027-01-01 12:12:35
-# DOMAIN: 108610
-# V2RAY-FULL: 43
-# V2RAY-REGEX: 3
+# UPDATED: 2027-01-01 21:58:48
+# DOMAIN: 108653
+# DOMAIN-REGEX: 3
 # TOTAL: 108656
 
 payload:
@@ -108620,49 +108619,49 @@ payload:
   - DOMAIN,zzzyyy.com
   - DOMAIN,zzzzaaaa.com
   - DOMAIN,zzzzzz.me
-  - DOMAIN,account-cn.alibabacloud.com:@cn
-  - DOMAIN,ads3-normal-hl.zijieapi.com:@ads
-  - DOMAIN,ads3-normal.zijieapi.com:@ads
-  - DOMAIN,ads5-normal-hl.zijieapi.com:@ads
-  - DOMAIN,ads5-normal.zijieapi.com:@ads
-  - DOMAIN,api.alibabacloud.com:@cn
+  - DOMAIN,account-cn.alibabacloud.com
+  - DOMAIN,ads3-normal-hl.zijieapi.com
+  - DOMAIN,ads3-normal.zijieapi.com
+  - DOMAIN,ads5-normal-hl.zijieapi.com
+  - DOMAIN,ads5-normal.zijieapi.com
+  - DOMAIN,api.alibabacloud.com
   - DOMAIN,api.blipsandchitz.me
-  - DOMAIN,apilog-web.acfun.cn:@ads,@telemetry
-  - DOMAIN,cn.alibabacloud.com:@cn
+  - DOMAIN,apilog-web.acfun.cn
+  - DOMAIN,cn.alibabacloud.com
   - DOMAIN,end-api.shallow.ink
   - DOMAIN,end.shallow.ink
-  - DOMAIN,izattime.qcomgeo2.com:@cn
-  - DOMAIN,log-sdk.gifshow.com:@ads,@telemetry
-  - DOMAIN,log3-applog-hl.fqnovel.com:@ads,@telemetry
-  - DOMAIN,log3-applog.fqnovel.com:@ads,@telemetry
-  - DOMAIN,log5-applog-hl.fqnovel.com:@ads,@telemetry
-  - DOMAIN,log5-applog.fqnovel.com:@ads,@telemetry
-  - DOMAIN,ntp.aliyun.com:@cn
-  - DOMAIN,ntp.tencent.com:@cn
-  - DOMAIN,ntp1.aliyun.com:@cn
-  - DOMAIN,ntp1.tencent.com:@cn
-  - DOMAIN,ntp2.aliyun.com:@cn
-  - DOMAIN,ntp2.tencent.com:@cn
-  - DOMAIN,ntp3.aliyun.com:@cn
-  - DOMAIN,ntp3.tencent.com:@cn
-  - DOMAIN,ntp4.aliyun.com:@cn
-  - DOMAIN,ntp4.tencent.com:@cn
-  - DOMAIN,ntp5.aliyun.com:@cn
-  - DOMAIN,ntp5.tencent.com:@cn
-  - DOMAIN,ntp6.aliyun.com:@cn
-  - DOMAIN,ntp7.aliyun.com:@cn
-  - DOMAIN,p3-ad-sign.byteimg.com:@ads
-  - DOMAIN,p6-ad-sign.byteimg.com:@ads
-  - DOMAIN,p9-ad-sign.byteimg.com:@ads
-  - DOMAIN,rtlog3-applog-hl.fqnovel.com:@ads,@telemetry
-  - DOMAIN,rtlog3-applog.fqnovel.com:@ads,@telemetry
-  - DOMAIN,rtlog5-applog-hl.fqnovel.com:@ads,@telemetry
-  - DOMAIN,rtlog5-applog.fqnovel.com:@ads,@telemetry
-  - DOMAIN,status.alibabacloud.com:@cn
-  - DOMAIN,time.izatcloud.net:@cn
-  - DOMAIN,time.xtracloud.net:@cn
-  - DOMAIN,wlog.kuaishou.com:@ads,@telemetry
-  - DOMAIN,xtratime.qcomgeo2.com:@cn
-  - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$:@cn
-  - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$:@cn
-  - DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$:@cn
+  - DOMAIN,izattime.qcomgeo2.com
+  - DOMAIN,log-sdk.gifshow.com
+  - DOMAIN,log3-applog-hl.fqnovel.com
+  - DOMAIN,log3-applog.fqnovel.com
+  - DOMAIN,log5-applog-hl.fqnovel.com
+  - DOMAIN,log5-applog.fqnovel.com
+  - DOMAIN,ntp.aliyun.com
+  - DOMAIN,ntp.tencent.com
+  - DOMAIN,ntp1.aliyun.com
+  - DOMAIN,ntp1.tencent.com
+  - DOMAIN,ntp2.aliyun.com
+  - DOMAIN,ntp2.tencent.com
+  - DOMAIN,ntp3.aliyun.com
+  - DOMAIN,ntp3.tencent.com
+  - DOMAIN,ntp4.aliyun.com
+  - DOMAIN,ntp4.tencent.com
+  - DOMAIN,ntp5.aliyun.com
+  - DOMAIN,ntp5.tencent.com
+  - DOMAIN,ntp6.aliyun.com
+  - DOMAIN,ntp7.aliyun.com
+  - DOMAIN,p3-ad-sign.byteimg.com
+  - DOMAIN,p6-ad-sign.byteimg.com
+  - DOMAIN,p9-ad-sign.byteimg.com
+  - DOMAIN,rtlog3-applog-hl.fqnovel.com
+  - DOMAIN,rtlog3-applog.fqnovel.com
+  - DOMAIN,rtlog5-applog-hl.fqnovel.com
+  - DOMAIN,rtlog5-applog.fqnovel.com
+  - DOMAIN,status.alibabacloud.com
+  - DOMAIN,time.izatcloud.net
+  - DOMAIN,time.xtracloud.net
+  - DOMAIN,wlog.kuaishou.com
+  - DOMAIN,xtratime.qcomgeo2.com
+  - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
+  - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
+  - DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$

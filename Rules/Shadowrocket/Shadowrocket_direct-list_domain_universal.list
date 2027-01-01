@@ -3,7 +3,7 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
-# UPDATED: 2027-01-01 14:47:26
+# UPDATED: 2027-01-01 23:06:53
 # DOMAIN: 108653
 # TOTAL: 108653
 # PLATFORM: universal
@@ -108618,46 +108618,46 @@ zzzyy.com
 zzzyyy.com
 zzzzaaaa.com
 zzzzzz.me
-account-cn.alibabacloud.com:@cn
-ads3-normal-hl.zijieapi.com:@ads
-ads3-normal.zijieapi.com:@ads
-ads5-normal-hl.zijieapi.com:@ads
-ads5-normal.zijieapi.com:@ads
-api.alibabacloud.com:@cn
+account-cn.alibabacloud.com
+ads3-normal-hl.zijieapi.com
+ads3-normal.zijieapi.com
+ads5-normal-hl.zijieapi.com
+ads5-normal.zijieapi.com
+api.alibabacloud.com
 api.blipsandchitz.me
-apilog-web.acfun.cn:@ads,@telemetry
-cn.alibabacloud.com:@cn
+apilog-web.acfun.cn
+cn.alibabacloud.com
 end-api.shallow.ink
 end.shallow.ink
-izattime.qcomgeo2.com:@cn
-log-sdk.gifshow.com:@ads,@telemetry
-log3-applog-hl.fqnovel.com:@ads,@telemetry
-log3-applog.fqnovel.com:@ads,@telemetry
-log5-applog-hl.fqnovel.com:@ads,@telemetry
-log5-applog.fqnovel.com:@ads,@telemetry
-ntp.aliyun.com:@cn
-ntp.tencent.com:@cn
-ntp1.aliyun.com:@cn
-ntp1.tencent.com:@cn
-ntp2.aliyun.com:@cn
-ntp2.tencent.com:@cn
-ntp3.aliyun.com:@cn
-ntp3.tencent.com:@cn
-ntp4.aliyun.com:@cn
-ntp4.tencent.com:@cn
-ntp5.aliyun.com:@cn
-ntp5.tencent.com:@cn
-ntp6.aliyun.com:@cn
-ntp7.aliyun.com:@cn
-p3-ad-sign.byteimg.com:@ads
-p6-ad-sign.byteimg.com:@ads
-p9-ad-sign.byteimg.com:@ads
-rtlog3-applog-hl.fqnovel.com:@ads,@telemetry
-rtlog3-applog.fqnovel.com:@ads,@telemetry
-rtlog5-applog-hl.fqnovel.com:@ads,@telemetry
-rtlog5-applog.fqnovel.com:@ads,@telemetry
-status.alibabacloud.com:@cn
-time.izatcloud.net:@cn
-time.xtracloud.net:@cn
-wlog.kuaishou.com:@ads,@telemetry
-xtratime.qcomgeo2.com:@cn
+izattime.qcomgeo2.com
+log-sdk.gifshow.com
+log3-applog-hl.fqnovel.com
+log3-applog.fqnovel.com
+log5-applog-hl.fqnovel.com
+log5-applog.fqnovel.com
+ntp.aliyun.com
+ntp.tencent.com
+ntp1.aliyun.com
+ntp1.tencent.com
+ntp2.aliyun.com
+ntp2.tencent.com
+ntp3.aliyun.com
+ntp3.tencent.com
+ntp4.aliyun.com
+ntp4.tencent.com
+ntp5.aliyun.com
+ntp5.tencent.com
+ntp6.aliyun.com
+ntp7.aliyun.com
+p3-ad-sign.byteimg.com
+p6-ad-sign.byteimg.com
+p9-ad-sign.byteimg.com
+rtlog3-applog-hl.fqnovel.com
+rtlog3-applog.fqnovel.com
+rtlog5-applog-hl.fqnovel.com
+rtlog5-applog.fqnovel.com
+status.alibabacloud.com
+time.izatcloud.net
+time.xtracloud.net
+wlog.kuaishou.com
+xtratime.qcomgeo2.com
