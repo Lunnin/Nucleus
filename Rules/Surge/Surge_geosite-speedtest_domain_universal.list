@@ -1,0 +1,31 @@
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/speedtest.yaml
+# NAME: geosite-speedtest
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Surge 规则中的 DOMAIN-SET 类型
+# UPDATED: 2027-01-01 14:22:19
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 19
+# TOTAL: 20
+# PLATFORM: universal
+
+.cdnst.net
+.cellmaps.com
+.ekahau.cloud
+.ekahau.com
+.ookla-speedtest-central.hgconair.hgc.com.hk
+.ookla.com
+.ooklaserver.net
+.pingtest.net
+.speedtest.app
+.speedtest.cc
+.speedtest.co
+.speedtest.ee
+.speedtest.in
+.speedtest.me
+.speedtest.net
+.speedtest.ng
+.speedtest.tv
+.speedtestcustom.com
+.webtest.net
+www.speedtest.net.cdn.cloudflare.net

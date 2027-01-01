@@ -3,9 +3,9 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-12-10 19:08:18
-# DOMAIN-SUFFIX: 21
-# TOTAL: 21
+# UPDATED: 2027-01-01 12:12:06
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 
 payload:
   - DOMAIN-SUFFIX,cdn-telegram.org
@@ -14,6 +14,7 @@ payload:
   - DOMAIN-SUFFIX,fragment.com
   - DOMAIN-SUFFIX,graph.org
   - DOMAIN-SUFFIX,quiz.directory
+  - DOMAIN-SUFFIX,stel.com
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tdesktop.com
   - DOMAIN-SUFFIX,telega.one

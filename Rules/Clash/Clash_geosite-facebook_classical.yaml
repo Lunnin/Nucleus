@@ -3,18 +3,18 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-12-10 19:08:15
+# UPDATED: 2027-01-01 12:12:04
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 396
 # TOTAL: 397
 
 payload:
-  - DOMAIN,fbcdn-a.akamaihd.net
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
   - DOMAIN-SUFFIX,acebooik.com
   - DOMAIN-SUFFIX,acebook.com
   - DOMAIN-SUFFIX,advancediddetection.com
+  - DOMAIN-SUFFIX,analytics.facebook.com
   - DOMAIN-SUFFIX,askfacebook.net
   - DOMAIN-SUFFIX,askfacebook.org
   - DOMAIN-SUFFIX,atdmt2.com
@@ -121,6 +121,7 @@ payload:
   - DOMAIN-SUFFIX,facebook30.net
   - DOMAIN-SUFFIX,facebook30.org
   - DOMAIN-SUFFIX,facebook4business.com
+  - DOMAIN-SUFFIX,facebookads.com
   - DOMAIN-SUFFIX,facebookadvertisingsecrets.com
   - DOMAIN-SUFFIX,facebookatschool.com
   - DOMAIN-SUFFIX,facebookawards.com
@@ -210,6 +211,7 @@ payload:
   - DOMAIN-SUFFIX,facebooktv.org
   - DOMAIN-SUFFIX,facebookvacation.com
   - DOMAIN-SUFFIX,facebookw.com
+  - DOMAIN-SUFFIX,facebookwork.com
   - DOMAIN-SUFFIX,facebookworld.com
   - DOMAIN-SUFFIX,facebool.com
   - DOMAIN-SUFFIX,facebool.info
@@ -379,7 +381,9 @@ payload:
   - DOMAIN-SUFFIX,nextstop.com
   - DOMAIN-SUFFIX,online-deals.net
   - DOMAIN-SUFFIX,opencreate.org
+  - DOMAIN-SUFFIX,pixel.facebook.com
   - DOMAIN-SUFFIX,reachtheworldonfacebook.com
+  - DOMAIN-SUFFIX,redkix.com
   - DOMAIN-SUFFIX,shopfacebook.com
   - DOMAIN-SUFFIX,sportsfacebook.com
   - DOMAIN-SUFFIX,sportstream.com
@@ -392,6 +396,8 @@ payload:
   - DOMAIN-SUFFIX,toplayerserver.com
   - DOMAIN-SUFFIX,viewpointsfromfacebook.com
   - DOMAIN-SUFFIX,whyfacebook.com
+  - DOMAIN-SUFFIX,workplace.com
+  - DOMAIN-SUFFIX,workplaceusecases.com
   - DOMAIN-SUFFIX,worldhack.com
   - DOMAIN-SUFFIX,www-facebook.com
   - DOMAIN-SUFFIX,wwwfacebok.com
@@ -399,10 +405,4 @@ payload:
   - DOMAIN-SUFFIX,wwwmfacebook.com
   - DOMAIN-SUFFIX,zuckerberg.com
   - DOMAIN-SUFFIX,zuckerberg.net
-  - DOMAIN-SUFFIX,facebookwork.com
-  - DOMAIN-SUFFIX,redkix.com
-  - DOMAIN-SUFFIX,workplace.com
-  - DOMAIN-SUFFIX,workplaceusecases.com
-  - DOMAIN-SUFFIX,analytics.facebook.com
-  - DOMAIN-SUFFIX,facebookads.com
-  - DOMAIN-SUFFIX,pixel.facebook.com
+  - DOMAIN,fbcdn-a.akamaihd.net

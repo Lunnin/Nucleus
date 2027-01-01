@@ -3,10 +3,10 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Ipcidr 类型
-# UPDATED: 2026-12-10 19:15:59
+# UPDATED: 2027-01-01 13:39:31
 # IP-CIDR: 80
-# IP-CIDR6: 43
-# TOTAL: 123
+# IP-CIDR6: 44
+# TOTAL: 124
 
 payload:
   - 31.13.24.0/21
@@ -130,5 +130,6 @@ payload:
   - 2c0f:ef78:5::/48
   - 2c0f:ef78:9::/48
   - 2c0f:ef78:c::/47
+  - 2c0f:ef78:e::/48
   - 2c0f:ef78:10::/47
   - 2c0f:ef78:12::/48

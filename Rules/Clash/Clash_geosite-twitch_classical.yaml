@@ -3,12 +3,20 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-12-10 19:07:48
+# UPDATED: 2027-01-01 12:11:45
 # DOMAIN: 27
 # DOMAIN-SUFFIX: 8
 # TOTAL: 35
 
 payload:
+  - DOMAIN-SUFFIX,ext-twitch.tv
+  - DOMAIN-SUFFIX,jtvnw.net
+  - DOMAIN-SUFFIX,live-video.net
+  - DOMAIN-SUFFIX,ttvnw.net
+  - DOMAIN-SUFFIX,twitch.tv
+  - DOMAIN-SUFFIX,twitchcdn.net
+  - DOMAIN-SUFFIX,twitchcon.com
+  - DOMAIN-SUFFIX,twitchsvc.net
   - DOMAIN,d1g1f25tn8m2e6.cloudfront.net
   - DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
   - DOMAIN,d1mhjrowxxagfy.cloudfront.net
@@ -36,11 +44,3 @@ payload:
   - DOMAIN,dqrpb9wgowsf5.cloudfront.net
   - DOMAIN,ds0h3roq6wcgc.cloudfront.net
   - DOMAIN,dykkng5hnh52u.cloudfront.net
-  - DOMAIN-SUFFIX,ext-twitch.tv
-  - DOMAIN-SUFFIX,jtvnw.net
-  - DOMAIN-SUFFIX,live-video.net
-  - DOMAIN-SUFFIX,ttvnw.net
-  - DOMAIN-SUFFIX,twitch.tv
-  - DOMAIN-SUFFIX,twitchcdn.net
-  - DOMAIN-SUFFIX,twitchcon.com
-  - DOMAIN-SUFFIX,twitchsvc.net

@@ -3,17 +3,18 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-12-10 19:10:43
+# UPDATED: 2027-01-01 12:14:24
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 39
 # TOTAL: 41
 
 payload:
-  - location.microsoft.com
   - +.bing
-  - +.flipwithsurface.com
-  - +.microsoftpartnersolutions.com
+  - +.bing.com
+  - +.bing.com.cn
+  - +.bing.net
   - +.bing123.com
+  - +.bingads.com
   - +.bingagencyawards.com
   - +.bingapis.com
   - +.bingapistatistics.com
@@ -23,30 +24,29 @@ payload:
   - +.bingvisualsearch.com
   - +.bingworld.com
   - +.bluehatnights.com
-  - +.dictate.ms
-  - +.bing.com
-  - +.bing.net
-  - +.masalladeloslimites.com
-  - +.office365love.com
-  - +.microsoftdiplomados.com
-  - +.microsoftlatamholiday.com
-  - +.microsoftmxfilantropia.com
-  - +.microsoft-give.com
-  - +.msunlimitedcloudsummit.com
-  - +.microsoftcloudsummit.com
-  - +.office365tw.com
-  - +.renovacionoffice.com
-  - +.sprinklesapp.com
-  - +.copilot-stg.com
-  - +.copilot.com
-  - +.copilot.cloud.microsoft
-  - +.copilot.microsoft.com
-  - +.bing.com.cn
-  - +.bingads.com
   - +.cn.bing.com
   - +.cn.bing.net
   - +.cn.mm.bing.net
+  - +.copilot-stg.com
+  - +.copilot.cloud.microsoft
+  - +.copilot.com
+  - +.copilot.microsoft.com
+  - +.dictate.ms
   - +.ditu.live.com
+  - +.flipwithsurface.com
+  - +.masalladeloslimites.com
+  - +.microsoft-give.com
+  - +.microsoftcloudsummit.com
+  - +.microsoftdiplomados.com
+  - +.microsoftlatamholiday.com
+  - +.microsoftmxfilantropia.com
+  - +.microsoftpartnersolutions.com
+  - +.msunlimitedcloudsummit.com
+  - +.office365love.com
+  - +.office365tw.com
   - +.r.bing.com
+  - +.renovacionoffice.com
+  - +.sprinklesapp.com
   - +.th.bing.com
   - bj1.api.bing.com
+  - location.microsoft.com

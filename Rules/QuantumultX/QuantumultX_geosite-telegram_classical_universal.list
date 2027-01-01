@@ -1,0 +1,32 @@
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.yaml
+# NAME: geosite-telegram
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Quantumult X 规则中的 Classical 类型
+# UPDATED: 2027-01-01 14:49:25
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# PLATFORM: universal
+
+HOST-SUFFIX,cdn-telegram.org,PROXY
+HOST-SUFFIX,comments.app,PROXY
+HOST-SUFFIX,contest.com,PROXY
+HOST-SUFFIX,fragment.com,PROXY
+HOST-SUFFIX,graph.org,PROXY
+HOST-SUFFIX,quiz.directory,PROXY
+HOST-SUFFIX,stel.com,PROXY
+HOST-SUFFIX,t.me,PROXY
+HOST-SUFFIX,tdesktop.com,PROXY
+HOST-SUFFIX,telega.one,PROXY
+HOST-SUFFIX,telegra.ph,PROXY
+HOST-SUFFIX,telegram-cdn.org,PROXY
+HOST-SUFFIX,telegram.dog,PROXY
+HOST-SUFFIX,telegram.me,PROXY
+HOST-SUFFIX,telegram.org,PROXY
+HOST-SUFFIX,telegram.space,PROXY
+HOST-SUFFIX,telesco.pe,PROXY
+HOST-SUFFIX,tg.dev,PROXY
+HOST-SUFFIX,ton.org,PROXY
+HOST-SUFFIX,toncenter.com,PROXY
+HOST-SUFFIX,tx.me,PROXY
+HOST-SUFFIX,usercontent.dev,PROXY

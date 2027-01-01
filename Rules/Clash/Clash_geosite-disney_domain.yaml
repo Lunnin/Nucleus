@@ -3,33 +3,51 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-12-10 19:10:07
-# DOMAIN: 6
+# UPDATED: 2027-01-01 12:13:58
+# DOMAIN: 4
 # DOMAIN-SUFFIX: 218
-# TOTAL: 224
+# TOTAL: 222
 
 payload:
-  - disneyplus.com.ssl.sc.omtrdc.net
-  - espn.api.edge.bamgrid.com
-  - espn.hb.omtrdc.net
-  - espndotcom.tt.omtrdc.net
-  - hulu.playback.edge.bamgrid.com
-  - +.hulu.jp
-  - +.disney.hu
-  - +.starplus.com
+  - +.112263.com
+  - +.20thcenturystudios.com
+  - +.20thcenturystudios.com.au
+  - +.20thcenturystudios.com.br
+  - +.20thcenturystudios.jp
+  - +.abc-studios.com
+  - +.abc.com
+  - +.abcnews.com
+  - +.adventuresbydisney.com
+  - +.babble.com
+  - +.babyzone.com
+  - +.bamgrid.com
+  - +.bamtech.net
+  - +.beautyandthebeastmusical.co.uk
+  - +.callhulu.com
+  - +.detpress.com
+  - +.dilcdn.com
+  - +.disney-asia.com
+  - +.disney-discount.com
+  - +.disney-plus.net
+  - +.disney-portal.my.onetrust.com
+  - +.disney-studio.com
+  - +.disney-studio.net
+  - +.disney.asia
+  - +.disney.be
+  - +.disney.bg
   - +.disney.ca
   - +.disney.ch
-  - +.starott.com
-  - +.ngeo.com
-  - +.nationalgeographicpartners.com
-  - +.nationalgeographic.com
-  - +.natgeomaps.com
-  - +.themarvelexperiencetour.com
+  - +.disney.co.il
+  - +.disney.co.jp
+  - +.disney.co.kr
+  - +.disney.co.th
+  - +.disney.co.uk
+  - +.disney.co.za
   - +.disney.com
-  - +.marvelsuperwar.com
-  - +.marvelsuperheroseptember.com
-  - +.marvelspotlightplays.com
-  - +.marvelsdoubleagent.com
+  - +.disney.com.au
+  - +.disney.com.br
+  - +.disney.com.hk
+  - +.disney.com.tw
   - +.disney.cz
   - +.disney.de
   - +.disney.dk
@@ -37,7 +55,7 @@ payload:
   - +.disney.fi
   - +.disney.fr
   - +.disney.gr
-  - +.disneytvajobs.com
+  - +.disney.hu
   - +.disney.id
   - +.disney.in
   - +.disney.io
@@ -52,35 +70,9 @@ payload:
   - +.disney.ru
   - +.disney.se
   - +.disney.sg
-  - +.disneyanimation.com
-  - +.fxnetwork.com
-  - +.fxnetworks.com
-  - +.lucasfilm.com
-  - +.pixar.com
-  - +.searchlightpictures.com
-  - +.thewaltdisneycompany.com
-  - +.waltdisneystudios.com
-  - +.disneylandparis.com
-  - +.hongkongdisneyland.com
-  - +.tokyodisneyresort.jp
-  - +.20thcenturystudios.com
-  - +.marvelpinball.com
-  - +.marvelparty.net
-  - +.20thcenturystudios.jp
-  - +.adventuresbydisney.com
-  - +.disneyworld-go.com
-  - +.babyzone.com
-  - +.marveldimensionofheroes.com
-  - +.detpress.com
-  - +.dilcdn.com
-  - +.disney-asia.com
-  - +.disney-discount.com
-  - +.disney-plus.net
-  - +.marvel10thanniversary.com
-  - +.disney-studio.com
-  - +.disney-studio.net
   - +.disneyaccount.com
   - +.disneyadsales.com
+  - +.disneyanimation.com
   - +.disneyarena.com
   - +.disneyaulani.com
   - +.disneybaby.com
@@ -95,14 +87,15 @@ payload:
   - +.disneyinternationalhd.com
   - +.disneyjunior.com
   - +.disneyjuniortreataday.com
+  - +.disneylandparis.com
   - +.disneylatino.com
-  - +.marvel.com
-  - +.wwwhuluplus.com
-  - +.thehulubraintrust.com
+  - +.disneymagicmoments.co.il
+  - +.disneymagicmoments.co.uk
+  - +.disneymagicmoments.co.za
   - +.disneymagicmoments.de
   - +.disneymagicmoments.es
   - +.disneymagicmoments.fr
-  - +.registerhulu.com
+  - +.disneymagicmoments.gen.tr
   - +.disneymagicmoments.gr
   - +.disneymagicmoments.it
   - +.disneymagicmoments.pl
@@ -114,7 +107,7 @@ payload:
   - +.disneynewseries.com
   - +.disneynow.com
   - +.disneypeoplesurveys.com
-  - +.payhulu.com
+  - +.disneyplus.bn5x.net
   - +.disneyplus.com
   - +.disneyprivacycenter.com
   - +.disneyredirects.com
@@ -123,63 +116,41 @@ payload:
   - +.disneystreaming.com
   - +.disneysubscription.com
   - +.disneytermsofuse.com
-  - +.originalhulu.com
-  - +.disney.bg
-  - +.disney.be
-  - +.babble.com
-  - +.dssott.com
-  - +.freeform.com
-  - +.go-disneyworldgo.com
-  - +.go.com
-  - +.mickey.tv
-  - +.moviesanywhere.com
-  - +.nomadlandmovie.ch
-  - +.playmation.com
-  - +.shopdisney.com
-  - +.shops-disney.com
-  - +.sorcerersarena.com
-  - +.spaindisney.com
-  - +.star-brasil.com
-  - +.star-latam.com
-  - +.starwars.com
-  - +.starwarsgalacticstarcruiser.com
-  - +.starwarskids.com
-  - +.streamingdisney.net
-  - +.thestationbymaker.com
-  - +.thisispolaris.com
-  - +.watchdisneyfe.com
-  - +.abc-studios.com
-  - +.abc.com
-  - +.abcnews.com
-  - +.edgedatg.com
-  - +.bamgrid.com
-  - +.bamtech.net
+  - +.disneytickets.co.uk
+  - +.disneyturkiye.com.tr
+  - +.disneytvajobs.com
+  - +.disneyworld-go.com
   - +.dmed.technology
+  - +.dssott.com
   - +.dtci.co
   - +.dtci.technology
+  - +.edgedatg.com
+  - +.espn.co.uk
   - +.espn.com
   - +.espn.net
   - +.espncdn.com
   - +.espnqa.com
-  - +.watchespn.com
-  - +.myhulu.com
-  - +.hotstar.com
-  - +.hotstar-cdn.net
-  - +.hotstar-labs.com
-  - +.hotstarext.com
-  - +.mushymush.tv
-  - +.112263.com
-  - +.callhulu.com
   - +.findyourlimits.com
+  - +.freeform.com
   - +.freehulu.com
+  - +.fxnetwork.com
+  - +.fxnetworks.com
+  - +.go-disneyworldgo.com
+  - +.go.com
+  - +.hongkongdisneyland.com
   - +.hooloo.tv
   - +.hoolu.com
   - +.hoolu.tv
+  - +.hotstar-cdn.net
+  - +.hotstar-labs.com
+  - +.hotstar.com
+  - +.hotstarext.com
+  - +.hsprepack.akamaized.net
   - +.hu1u.com
   - +.huloo.cc
   - +.huloo.tv
   - +.hulu.com
-  - +.disney.asia
+  - +.hulu.jp
   - +.hulu.tv
   - +.hulu.us
   - +.huluaction.com
@@ -208,28 +179,55 @@ payload:
   - +.hulutv.com
   - +.huluusa.com
   - +.joinmaidez.com
-  - +.disneyturkiye.com.tr
-  - +.disney.co.kr
-  - +.disneytickets.co.uk
-  - +.disney.com.hk
-  - +.disneymagicmoments.gen.tr
-  - +.disneymagicmoments.co.za
-  - +.disneymagicmoments.co.uk
-  - +.disneymagicmoments.co.il
-  - +.disneyplus.bn5x.net
-  - +.beautyandthebeastmusical.co.uk
-  - +.20thcenturystudios.com.br
-  - +.disney.com.br
-  - +.espn.co.uk
-  - +.disney.com.tw
-  - +.hsprepack.akamaized.net
-  - +.disney.com.au
-  - +.disney.co.za
-  - +.disney.co.uk
-  - +.disney.co.th
-  - +.20thcenturystudios.com.au
-  - +.disney.co.jp
-  - +.disney.co.il
-  - +.disney-portal.my.onetrust.com
+  - +.lucasfilm.com
+  - +.marvel.com
+  - +.marvel10thanniversary.com
+  - +.marveldimensionofheroes.com
+  - +.marvelparty.net
+  - +.marvelpinball.com
+  - +.marvelsdoubleagent.com
+  - +.marvelspotlightplays.com
+  - +.marvelsuperheroseptember.com
+  - +.marvelsuperwar.com
+  - +.mickey.tv
+  - +.moviesanywhere.com
+  - +.mushymush.tv
+  - +.myhulu.com
+  - +.natgeomaps.com
+  - +.nationalgeographic.com
+  - +.nationalgeographicpartners.com
+  - +.ngeo.com
+  - +.nomadlandmovie.ch
+  - +.originalhulu.com
+  - +.payhulu.com
+  - +.pixar.com
+  - +.playmation.com
+  - +.registerhulu.com
+  - +.searchlightpictures.com
   - +.shanghaidisneyresort.com
+  - +.shopdisney.com
+  - +.shops-disney.com
+  - +.sorcerersarena.com
+  - +.spaindisney.com
+  - +.star-brasil.com
+  - +.star-latam.com
+  - +.starott.com
+  - +.starplus.com
+  - +.starwars.com
+  - +.starwarsgalacticstarcruiser.com
+  - +.starwarskids.com
+  - +.streamingdisney.net
+  - +.thehulubraintrust.com
+  - +.themarvelexperiencetour.com
+  - +.thestationbymaker.com
+  - +.thewaltdisneycompany.com
+  - +.thisispolaris.com
+  - +.tokyodisneyresort.jp
+  - +.waltdisneystudios.com
+  - +.watchdisneyfe.com
+  - +.watchespn.com
+  - +.wwwhuluplus.com
   - disney.my.sentry.io
+  - disneyplus.com.ssl.sc.omtrdc.net
+  - espn.hb.omtrdc.net
+  - espndotcom.tt.omtrdc.net

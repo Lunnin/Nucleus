@@ -1,0 +1,31 @@
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/speedtest.yaml
+# NAME: geosite-speedtest
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Quantumult X 规则中的 Classical 类型
+# UPDATED: 2027-01-01 14:48:53
+# HOST: 1
+# HOST-SUFFIX: 19
+# TOTAL: 20
+# PLATFORM: universal
+
+HOST-SUFFIX,cdnst.net,PROXY
+HOST-SUFFIX,cellmaps.com,PROXY
+HOST-SUFFIX,ekahau.cloud,PROXY
+HOST-SUFFIX,ekahau.com,PROXY
+HOST-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk,PROXY
+HOST-SUFFIX,ookla.com,PROXY
+HOST-SUFFIX,ooklaserver.net,PROXY
+HOST-SUFFIX,pingtest.net,PROXY
+HOST-SUFFIX,speedtest.app,PROXY
+HOST-SUFFIX,speedtest.cc,PROXY
+HOST-SUFFIX,speedtest.co,PROXY
+HOST-SUFFIX,speedtest.ee,PROXY
+HOST-SUFFIX,speedtest.in,PROXY
+HOST-SUFFIX,speedtest.me,PROXY
+HOST-SUFFIX,speedtest.net,PROXY
+HOST-SUFFIX,speedtest.ng,PROXY
+HOST-SUFFIX,speedtest.tv,PROXY
+HOST-SUFFIX,speedtestcustom.com,PROXY
+HOST-SUFFIX,webtest.net,PROXY
+HOST,www.speedtest.net.cdn.cloudflare.net,PROXY

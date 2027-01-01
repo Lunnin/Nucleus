@@ -3,25 +3,31 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-12-10 19:10:08
+# UPDATED: 2027-01-01 12:14:00
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 65
-# TOTAL: 65
+# TOTAL: 66
 
 payload:
-  - +.hbo
   - +.beforeigners.com
   - +.brightline.tv
   - +.cinemax.com
   - +.discomax.com
   - +.elpionero.es
   - +.forthethrone.com
+  - +.h264.io
+  - +.hbo
+  - +.hbo-europe.com
   - +.hbo.ba
   - +.hbo.bg
   - +.hbo.com
+  - +.hbo.com.c.footprint.net
+  - +.hbo.com.edgesuite.net
   - +.hbo.cz
   - +.hbo.eu
   - +.hbo.hr
   - +.hbo.hu
+  - +.hbo.map.fastly.net
   - +.hbo.me
   - +.hbo.mk
   - +.hbo.pl
@@ -33,7 +39,7 @@ payload:
   - +.hboasia.com
   - +.hboenterprises.com
   - +.hboespana.com
-  - +.hbo-europe.com
+  - +.hbogo.co.th
   - +.hbogo.com
   - +.hbogo.cz
   - +.hbogo.eu
@@ -50,9 +56,11 @@ payload:
   - +.hbolacontent.net
   - +.hbolaunchpad.com
   - +.hbomailman.com
+  - +.hbomax-images.warnermediacdn.com
   - +.hbomax.com
   - +.hbomax.eu
   - +.hbomaxcdn.com
+  - +.hbomaxdash.s.llnwi.net
   - +.hbomediarelations.com
   - +.hbonordic.com
   - +.hbonordic.tv
@@ -66,10 +74,4 @@ payload:
   - +.max.com
   - +.maxgo.com
   - +.redbyhbo.com
-  - +.h264.io
-  - +.hbogo.co.th
-  - +.hbomax-images.warnermediacdn.com
-  - +.hbo.com.edgesuite.net
-  - +.hbo.map.fastly.net
-  - +.hbomaxdash.s.llnwi.net
-  - +.hbo.com.c.footprint.net
+  - d1mgq2hv32qvw2.cloudfront.net

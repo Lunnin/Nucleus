@@ -3,13 +3,12 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-12-10 19:08:01
+# UPDATED: 2027-01-01 12:11:55
 # DOMAIN: 1
 # DOMAIN-SUFFIX: 47
 # TOTAL: 48
 
 payload:
-  - DOMAIN,hulu.playback.edge.bamgrid.com
   - DOMAIN-SUFFIX,112263.com
   - DOMAIN-SUFFIX,callhulu.com
   - DOMAIN-SUFFIX,findyourlimits.com
@@ -57,3 +56,4 @@ payload:
   - DOMAIN-SUFFIX,registerhulu.com
   - DOMAIN-SUFFIX,thehulubraintrust.com
   - DOMAIN-SUFFIX,wwwhuluplus.com
+  - DOMAIN,hulu.playback.edge.bamgrid.com

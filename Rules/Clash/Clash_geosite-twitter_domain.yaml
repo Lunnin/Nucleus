@@ -3,24 +3,26 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Domain 类型
-# UPDATED: 2026-12-10 19:10:16
+# UPDATED: 2027-01-01 12:14:06
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 24
-# TOTAL: 24
+# TOTAL: 26
 
 payload:
-  - +.twitter.jp
-  - +.twitter.biz
+  - +.ads-twitter.com
+  - +.cms-twdigitalassets.com
+  - +.periscope.tv
   - +.pscp.tv
   - +.t.co
   - +.tellapart.com
   - +.tweetdeck.com
   - +.twimg.com
-  - +.twittercommunity.com
-  - +.x.com
-  - +.twitter.com
-  - +.periscope.tv
-  - +.cms-twdigitalassets.com
   - +.twitpic.com
+  - +.twitter.biz
+  - +.twitter.com
+  - +.twitter.jp
+  - +.twitter.map.fastly.net
+  - +.twittercommunity.com
   - +.twitterflightschool.com
   - +.twitterinc.com
   - +.twitteroauth.com
@@ -30,5 +32,6 @@ payload:
   - +.twttr.net
   - +.twvid.com
   - +.vine.co
-  - +.twitter.map.fastly.net
-  - +.ads-twitter.com
+  - +.x.com
+  - ads-api.twitter.com
+  - o30969.ingest.us.sentry.io

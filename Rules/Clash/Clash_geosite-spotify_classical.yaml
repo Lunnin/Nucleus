@@ -3,19 +3,12 @@
 # AUTHOR: https://github.com/Lunnin
 # TG_CHANNEL: https://t.me/NextCCB
 # DESC: 适用于 Clash 规则中的 Classical 类型
-# UPDATED: 2026-12-10 19:08:04
+# UPDATED: 2027-01-01 12:11:57
 # DOMAIN: 10
 # DOMAIN-SUFFIX: 18
 # TOTAL: 28
 
 payload:
-  - DOMAIN,audio-ak-spotify-com.akamaized.net
-  - DOMAIN,audio4-ak-spotify-com.akamaized.net
-  - DOMAIN,cdn-spotify-experiments.conductrics.com
-  - DOMAIN,heads-ak-spotify-com.akamaized.net
-  - DOMAIN,heads4-ak-spotify-com.akamaized.net
-  - DOMAIN,spotify.map.fastly.net
-  - DOMAIN,spotify.map.fastlylb.net
   - DOMAIN-SUFFIX,byspotify.com
   - DOMAIN-SUFFIX,lifeatspotify.com
   - DOMAIN-SUFFIX,pscdn.co
@@ -23,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,spoti.fi
   - DOMAIN-SUFFIX,spotify-everywhere.com
   - DOMAIN-SUFFIX,spotify.com
+  - DOMAIN-SUFFIX,spotify.com.edgesuite.net
   - DOMAIN-SUFFIX,spotify.design
   - DOMAIN-SUFFIX,spotify.link
   - DOMAIN-SUFFIX,spotifycdn.com
@@ -33,7 +27,13 @@ payload:
   - DOMAIN-SUFFIX,spotifyforvendors.com
   - DOMAIN-SUFFIX,spotifyjobs.com
   - DOMAIN-SUFFIX,tospotify.com
-  - DOMAIN-SUFFIX,spotify.com.edgesuite.net
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adstudio-assets.scdn.co
+  - DOMAIN,audio-ak-spotify-com.akamaized.net
+  - DOMAIN,audio4-ak-spotify-com.akamaized.net
   - DOMAIN,bloodhound.spotify.com
+  - DOMAIN,cdn-spotify-experiments.conductrics.com
+  - DOMAIN,heads-ak-spotify-com.akamaized.net
+  - DOMAIN,heads4-ak-spotify-com.akamaized.net
+  - DOMAIN,spotify.map.fastly.net
+  - DOMAIN,spotify.map.fastlylb.net
