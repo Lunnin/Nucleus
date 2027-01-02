@@ -1,0 +1,39 @@
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.yaml
+# NAME: discord
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
+# UPDATED: 2027-01-02 16:43:11
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 26
+# TOTAL: 28
+# PLATFORM: universal
+
+.airhorn.solutions
+.airhornbot.com
+.bigbeans.solutions
+.dis.gd
+.discord-activities.com
+.discord.co
+.discord.com
+.discord.design
+.discord.dev
+.discord.gg
+.discord.gift
+.discord.gifts
+.discord.media
+.discord.new
+.discord.store
+.discord.tools
+.discordactivities.com
+.discordapp.com
+.discordapp.io
+.discordapp.net
+.discordcdn.com
+.discordmerch.com
+.discordpartygames.com
+.discordsays.com
+.discordstatus.com
+.watchanimeattheoffice.com
+discord-attachments-uploads-prd.storage.googleapis.com
+hammerandchisel.ssl.zendesk.com

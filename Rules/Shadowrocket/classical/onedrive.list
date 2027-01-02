@@ -1,0 +1,21 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/onedrive.list
+# NAME: onedrive
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Shadowrocket 规则中的 RULE-SET 类型
+# UPDATED: 2027-01-02 16:40:41
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# PLATFORM: universal
+
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
+DOMAIN-SUFFIX,livefilestore.com
+DOMAIN-SUFFIX,onedrive.co
+DOMAIN-SUFFIX,onedrive.co.uk
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,onedrive.eu
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,onedrive.net
+DOMAIN-SUFFIX,onedrive.org
+DOMAIN-SUFFIX,storage.live.com

@@ -1,0 +1,19 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/apple-tv.list
+# NAME: apple-tv
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Quantumult X 规则中的 Classical 类型
+# UPDATED: 2027-01-02 16:38:20
+# HOST: 7
+# HOST-SUFFIX: 1
+# TOTAL: 8
+# PLATFORM: universal
+
+HOST,apple-tv-plus-press.apple.com,PROXY
+HOST,hls-amt.itunes.apple.com,PROXY
+HOST,hls.itunes.apple.com,PROXY
+HOST,np-edge.itunes.apple.com,PROXY
+HOST,play-edge.itunes.apple.com,PROXY
+HOST,tv.applemusic.com,PROXY
+HOST,uts-api.itunes.apple.com,PROXY
+HOST-SUFFIX,tv.apple.com,PROXY

@@ -1,0 +1,23 @@
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.yaml
+# NAME: reddit
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Surge 规则中的 DOMAIN-SET 类型
+# UPDATED: 2027-01-02 16:47:08
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# PLATFORM: universal
+
+.redd.it
+.reddit.app.link
+.reddit.com
+.reddit.map.fastly.net
+.redditblog.com
+.reddithelp.com
+.redditinc.com
+.redditmail.com
+.redditmedia.com
+.redditspace.com
+.redditstatic.com
+.redditstatus.com
+.reddituploads.com

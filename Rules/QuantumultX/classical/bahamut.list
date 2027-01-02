@@ -1,0 +1,16 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/bahamut.list
+# NAME: bahamut
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Quantumult X 规则中的 Classical 类型
+# UPDATED: 2027-01-02 16:38:05
+# HOST: 2
+# HOST-SUFFIX: 3
+# TOTAL: 5
+# PLATFORM: universal
+
+HOST,gamer-cds.cdn.hinet.net,PROXY
+HOST,gamer2-cds.cdn.hinet.net,PROXY
+HOST-SUFFIX,bahamut.akamaized.net,PROXY
+HOST-SUFFIX,bahamut.com.tw,PROXY
+HOST-SUFFIX,gamer.com.tw,PROXY

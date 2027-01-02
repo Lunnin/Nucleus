@@ -1,0 +1,36 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/spotify.list
+# NAME: spotify
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
+# UPDATED: 2027-01-02 16:42:56
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 18
+# TOTAL: 25
+# PLATFORM: universal
+
+audio-ak-spotify-com.akamaized.net
+audio4-ak-spotify-com.akamaized.net
+cdn-spotify-experiments.conductrics.com
+heads-ak-spotify-com.akamaized.net
+heads4-ak-spotify-com.akamaized.net
+spotify.map.fastly.net
+spotify.map.fastlylb.net
+.byspotify.com
+.lifeatspotify.com
+.pscdn.co
+.scdn.co
+.spoti.fi
+.spotify-everywhere.com
+.spotify.com
+.spotify.com.edgesuite.net
+.spotify.design
+.spotify.link
+.spotifycdn.com
+.spotifycdn.net
+.spotifycharts.com
+.spotifycodes.com
+.spotifyforbrands.com
+.spotifyforvendors.com
+.spotifyjobs.com
+.tospotify.com

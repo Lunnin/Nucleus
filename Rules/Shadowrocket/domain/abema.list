@@ -1,0 +1,32 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/abema.list
+# NAME: abema
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Shadowrocket 规则中的 DOMAIN-SET 类型
+# UPDATED: 2027-01-02 16:42:32
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 16
+# TOTAL: 21
+# PLATFORM: universal
+
+abematv.akamaized.net
+ds-linear-abematv.akamaized.net
+ds-vod-abematv.akamaized.net
+linear-abematv.akamaized.net
+vod-abematv.akamaized.net
+.abema-tv.com
+.abema.io
+.abema.tv
+.abematv.co.jp
+.adx.promo
+.ameba.jp
+.amebame.com
+.amebaownd.com
+.amebaowndme.com
+.ameblo.jp
+.bucketeer.jp
+.dokusho-ojikan.jp
+.hayabusa.dev
+.hayabusa.io
+.hayabusa.media
+.winticket.jp

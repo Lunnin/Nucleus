@@ -1,0 +1,32 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/abema.list
+# NAME: abema
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Quantumult X 规则中的 Classical 类型
+# UPDATED: 2027-01-02 16:38:04
+# HOST: 5
+# HOST-SUFFIX: 16
+# TOTAL: 21
+# PLATFORM: universal
+
+HOST,abematv.akamaized.net,DIRECT
+HOST,ds-linear-abematv.akamaized.net,DIRECT
+HOST,ds-vod-abematv.akamaized.net,DIRECT
+HOST,linear-abematv.akamaized.net,DIRECT
+HOST,vod-abematv.akamaized.net,DIRECT
+HOST-SUFFIX,abema-tv.com,DIRECT
+HOST-SUFFIX,abema.io,DIRECT
+HOST-SUFFIX,abema.tv,DIRECT
+HOST-SUFFIX,abematv.co.jp,DIRECT
+HOST-SUFFIX,adx.promo,DIRECT
+HOST-SUFFIX,ameba.jp,DIRECT
+HOST-SUFFIX,amebame.com,DIRECT
+HOST-SUFFIX,amebaownd.com,DIRECT
+HOST-SUFFIX,amebaowndme.com,DIRECT
+HOST-SUFFIX,ameblo.jp,DIRECT
+HOST-SUFFIX,bucketeer.jp,DIRECT
+HOST-SUFFIX,dokusho-ojikan.jp,DIRECT
+HOST-SUFFIX,hayabusa.dev,DIRECT
+HOST-SUFFIX,hayabusa.io,DIRECT
+HOST-SUFFIX,hayabusa.media,DIRECT
+HOST-SUFFIX,winticket.jp,DIRECT

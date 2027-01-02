@@ -1,0 +1,21 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/onedrive.list
+# NAME: onedrive
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Quantumult X 规则中的 Classical 类型
+# UPDATED: 2027-01-02 16:38:49
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# PLATFORM: universal
+
+HOST-SUFFIX,1drv.com,DIRECT
+HOST-SUFFIX,1drv.ms,DIRECT
+HOST-SUFFIX,livefilestore.com,DIRECT
+HOST-SUFFIX,onedrive.co,DIRECT
+HOST-SUFFIX,onedrive.co.uk,DIRECT
+HOST-SUFFIX,onedrive.com,DIRECT
+HOST-SUFFIX,onedrive.eu,DIRECT
+HOST-SUFFIX,onedrive.live.com,DIRECT
+HOST-SUFFIX,onedrive.net,DIRECT
+HOST-SUFFIX,onedrive.org,DIRECT
+HOST-SUFFIX,storage.live.com,DIRECT

@@ -1,0 +1,16 @@
+# SOURCE: https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/meta/apple.list
+# NAME: apple
+# AUTHOR: https://github.com/Lunnin
+# TG_CHANNEL: https://t.me/NextCCB
+# DESC: 适用于 Clash 规则中的 Ipcidr 类型
+# UPDATED: 2027-01-02 16:30:01
+# IP-CIDR: 1
+# IP-CIDR6: 4
+# TOTAL: 5
+
+payload:
+  - 17.0.0.0/8
+  - 2403:300::/32
+  - 2620:149::/32
+  - 2a01:b740::/32
+  - 2a01:b747::/32
